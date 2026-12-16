@@ -169,8 +169,8 @@ export default function LightingSystemSection() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative rounded-2xl border border-border overflow-hidden shadow-2xl w-full">
                 <img
-                  src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
-                  alt="Architectural roofline track detail"
+                  src="https://img.b2bpic.net/free-photo/detail-shot-modern-business-buildings_1359-970.jpg"
+                  alt="detail shot of modern business buildings"
                   className="h-64 w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-5">
