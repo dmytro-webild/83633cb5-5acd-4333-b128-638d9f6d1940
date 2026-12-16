@@ -35,22 +35,22 @@ export default function HomePage() {
               quote: "The system completely transformed our Marietta home exterior. During the day you literally can't see the tracks, but at night it looks like a 5-star luxury resort. Never getting on a ladder again!",
               name: "David & Sarah Miller",
               role: "Marietta Homeowners",
-              imageSrc: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
-              imageAlt: "David & Sarah Miller",
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-couple-playing-together-bedroom_1150-12013.jpg",
+              imageAlt: "Happy Couple Playing together in the bedroom",
             },
             {
               quote: "We love switching from warm architectural white during the week to Falcons red on Game Day and red, white, and blue for the 4th of July. The smartphone app is super easy to use.",
               name: "Marcus Vance",
               role: "Buckhead Estate Owner",
-              imageSrc: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
-              imageAlt: "Marcus Vance",
+              imageSrc: "https://img.b2bpic.net/free-photo/smiling-businessman-working-his-office-businessperson-professional-environment_482257-32722.jpg",
+              imageAlt: "Smiling Businessman working in his office. Businessperson in professional environment",
             },
             {
               quote: "The installation was flawless and done in a single afternoon. The custom trim color matched our soffits perfectly. Best upgrade we have ever made to our house.",
               name: "Elena Rostova",
               role: "Alpharetta Homeowner",
-              imageSrc: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
-              imageAlt: "Elena Rostova",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-confident-businesswoman-smiling_23-2148452708.jpg",
+              imageAlt: "Portrait of confident businesswoman smiling",
             },
           ]}
         />
