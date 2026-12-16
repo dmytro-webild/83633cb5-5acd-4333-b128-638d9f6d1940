@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@200;300;400;500&family=Playfair+Display+SC:wght@400;700&family=Qwitcher+Grypen:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@200;300;400;500&family=Playfair+Display+SC:wght@400;700&family=Qwitcher+Grypen:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -7,16 +7,24 @@
   --breakpoint-lg: 55rem;
 }
 
+/* webild:theme-ai */
 :root {
-  --primary-cta: #d4af37;
-  --primary-cta-text: #090a0d;
-  --secondary-cta: #1a1e24;
-  --secondary-cta-text: #f6f3eb;
+  --glow-deep: #5c0603;
+  --glow-mid: #e0300c;
+  --glow-low: #ffb347;
+  --glow-floor: #ffe6a8;
+  --glass-tint: #a8100a;
+  --glass-glow: #ff8a2c;
+  --glass-sky: #1a0101;
+  --primary-cta: #f8f1e6;
+  --primary-cta-text: #050101;
+  --secondary-cta: #0f0201;
+  --secondary-cta-text: #f8f1e6;
   --background-accent: #2ba49b;
 
-  --background: #090a0d;
-  --foreground: #f6f3eb;
-  --card: #13151c;
+  --background: #050101;
+  --foreground: #f8f1e6;
+  --card: #160201;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -24,15 +32,15 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #181b22;
-  --muted-foreground: #a6a29a;
-  --accent: #d4af37;
-  --accent-foreground: #090a0d;
-  --deep: #050608;
-  --deep-foreground: #f6f3eb;
-  --destructive: #d95847;
+  --muted: #130201;
+  --muted-foreground: #9c968f;
+  --accent: #ff8a2c;
+  --accent-foreground: #050101;
+  --deep: #030101;
+  --deep-foreground: #f8f1e6;
+  --destructive: #ff6b5b;
   --destructive-foreground: #ffffff;
-  --border: #232730;
+  --border: #292523;
   --input: var(--border);
   --ring: var(--primary-cta);
   --hairline: color-mix(in srgb, var(--foreground) 14%, transparent);
@@ -50,8 +58,8 @@
     radial-gradient(ellipse 70% 60% at 50% 45%, rgb(var(--backdrop-deep-shade) / 0.06) 0%, transparent 70%),
     radial-gradient(ellipse 120% 110% at 50% 50%, transparent 55%, rgb(0 0 0 / 0.85) 100%);
 
-  --font-heading: "Playfair Display SC", "Didot", "Bodoni 72", Georgia, serif;
-  --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Inter Tight", "Didot", "Bodoni 72", Georgia, serif;
+  --font-body: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-accent: "Qwitcher Grypen", "Snell Roundhand", cursive;
   --font-serif: var(--font-heading);
