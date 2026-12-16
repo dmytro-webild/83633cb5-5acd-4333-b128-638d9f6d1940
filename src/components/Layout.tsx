@@ -7,93 +7,21 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="glass" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarCrossMark
-          brand="LuminaRoof"
           navItems={[
-            {
-              name: "Overview",
-              href: "#home"
-            },
-            {
-              name: "Design",
-              href: "#about"
-            },
-            {
-              name: "Technology",
-              href: "#services"
-            },
-            {
-              name: "Reviews",
-              href: "#testimonial"
-            },
-            {
-              name: "Contact",
-              href: "#contact"
-            }
+            { name: "Home", href: "/" },
+            { name: "Our System", href: "/system" },
+            { name: "Project Gallery", href: "/gallery" },
+            { name: "About Us", href: "/about" },
+            { name: "Contact", href: "/contact" },
           ]}
+          primaryButton={{ text: "Request Free Estimate", href: "/contact" }}
         />
       </header>
       <main className="flex-grow" data-button="default" data-card="glass" data-pattern="none">
         <Outlet />
       </main>
       <footer data-webild-section="Footer" data-section="footer">
-        <FooterGlowWordmark
-          brand="LuminaRoof"
-          note="Premium permanent roofline lighting systems custom engineered for modern home architecture."
-          columns={[
-            {
-              title: "Navigation",
-              links: [
-                {
-                  text: "Home",
-                  href: "#home"
-                },
-                {
-                  text: "Architecture",
-                  href: "#about"
-                },
-                {
-                  text: "Systems",
-                  href: "#services"
-                }
-              ]
-            },
-            {
-              title: "Company",
-              links: [
-                {
-                  text: "Testimonials",
-                  href: "#testimonial"
-                },
-                {
-                  text: "FAQ",
-                  href: "#faq"
-                },
-                {
-                  text: "Contact Us",
-                  href: "#contact"
-                }
-              ]
-            },
-            {
-              title: "Social",
-              links: [
-                {
-                  text: "Instagram",
-                  href: "#"
-                },
-                {
-                  text: "Pinterest",
-                  href: "#"
-                }
-              ]
-            }
-          ]}
-          copyright="© 2026 LuminaRoof Architectural Lighting. All rights reserved."
-          wordmark={[
-            "LUMINA",
-            "ROOF"
-          ]}
-        />
+        <FooterGlowWordmark />
       </footer>
     </div>
   );

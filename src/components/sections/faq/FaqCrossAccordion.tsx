@@ -2,8 +2,6 @@ import { useId, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import IndentTitle from "@/components/kit/IndentTitle";
-import { useKitMotion } from "@/components/kit/kitMotion";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -18,34 +16,73 @@ type FaqCrossAccordionProps = {
   className?: string;
 };
 
-const FaqCrossAccordion = ({
-  tag = "FAQ",
-  title = "Questions",
-  description = "Anything else, write to us and a maker will answer within two days.",
+export default function FaqCrossAccordion({
+  tag = "Frequently Asked Questions",
+  title = "Everything You Need to Know",
+  description = "Common questions about our commercial permanent roofline lighting systems in Atlanta.",
   items = [
-    { title: "How long does an order take?", description: "Pieces from the collection ship in about two weeks. Editions and commissions take eight to twelve weeks, depending on the mould." },
-    { title: "Can I choose my own colour?", description: "Yes. Pick from the 38 colours in our library, or we can mix a new one for editions of twenty pieces or more." },
-    { title: "Is every piece the same?", description: "No two are identical. Small bubbles and shifts in tone are part of hand-cast glass and are never treated as flaws." },
-    { title: "How do you ship glass?", description: "Every piece travels in a fitted crate with full insurance. If anything arrives damaged, we cast it again." },
-    { title: "Can I visit the studio?", description: "We open the studio on the first Saturday of each month. Book a slot and you can watch a pour." },
+    {
+      title: "Are the lights visible on my house during the daytime?",
+      description: "No! Our custom aluminum track system is engineered to fit snugly under your soffit and fascia. We custom color-match the aluminum channel to your exact trim color (White, Bronze, Black, Ivory, etc.) so it remains virtually invisible during the day."
+    },
+    {
+      title: "What makes this different from temporary Christmas lights?",
+      description: "Temporary Christmas lights are plastic strands held by clips that must be put up and taken down annually. Atlanta Permanent Lights is a commercial-grade, IP68 waterproof architectural lighting system installed once permanently. It gives you 2700K warm white everyday lighting plus millions of holiday and sports colors at the push of a button."
+    },
+    {
+      title: "How do I control the light colors and schedules?",
+      description: "Everything is controlled through our free iOS and Android mobile app. You can pick preset themes (Christmas, 4th of July, Falcons, Bulldogs), customize individual light colors, adjust brightness, set automatic timers, or build dynamic color-changing animations."
+    },
+    {
+      title: "How long does installation take?",
+      description: "Most residential roofline installations are completed in a single day by our certified installation team, with zero disruption to your daily routine."
+    },
+    {
+      title: "What warranty and service support do you offer?",
+      description: "We provide a comprehensive multi-year warranty on all lights, tracks, controllers, and wiring. Because we are locally based in North Atlanta, direct service and support are always just a phone call away at (404) 445-8837."
+    }
   ],
   ariaLabel,
   className,
-}: FaqCrossAccordionProps) => {
-  const kit = useKitMotion();
+}: FaqCrossAccordionProps) {
   const reduce = useReducedMotion();
+  const ease = [0.19, 1, 0.22, 1] as const;
   const baseId = useId();
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section aria-label={ariaLabel ?? title} className={cn("relative py-[var(--section-space)] text-foreground", className)}>
+    <section
+      aria-label={ariaLabel ?? title}
+      className={cn("relative py-[var(--section-space)] text-foreground overflow-hidden", className)}
+    >
       <div className="mx-auto w-[var(--container)]">
-        <div className="grid grid-cols-1 gap-y-4 lg:grid-cols-12 lg:gap-x-[var(--gap)]">
-          {tag && <p className="text-[length:var(--text-label)] text-muted-foreground lg:col-span-3 lg:pt-[0.55em]">{tag}</p>}
-          <IndentTitle text={title} className="text-[length:var(--text-h1)] lg:col-span-5 lg:col-start-4" />
-          {description && <p className="max-w-[24rem] text-balance text-[length:var(--text-body)] leading-[1.5] text-muted-foreground lg:col-span-3 lg:col-start-10 lg:self-end">{description}</p>}
+        
+        {/* Header Grid */}
+        <div className="grid grid-cols-1 gap-y-4 lg:grid-cols-12 lg:gap-x-[var(--gap)] items-end mb-12">
+          {tag && (
+            <div className="lg:col-span-3">
+              <p className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] leading-none">
+                {tag}
+              </p>
+            </div>
+          )}
+          <div className="lg:col-span-6">
+            <h2 className="font-heading text-[length:var(--text-h2)] font-normal uppercase tracking-tight leading-tight">
+              {title}
+            </h2>
+          </div>
+          {description && (
+            <div className="lg:col-span-3">
+              <p className="text-xs text-muted-foreground font-light leading-relaxed">
+                {description}
+              </p>
+            </div>
+          )}
         </div>
-        <motion.div aria-hidden="true" initial={reduce ? false : { scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true, margin: "0px 0px -6% 0px" }} transition={{ duration: kit.slow, ease: kit.ease }} className="mt-[clamp(1.5rem,3vw,3rem)] h-px origin-left bg-border" />
+
+        <div className="h-px w-full bg-border mb-8" />
+
+        {/* Accordion Rows */}
         <ul className="flex flex-col">
           {items.map((item, index) => {
             const isOpen = open === index;
@@ -59,18 +96,33 @@ const FaqCrossAccordion = ({
                   onClick={() => setOpen(isOpen ? null : index)}
                   className="group grid w-full cursor-pointer grid-cols-[2.5rem_1fr_auto] items-start gap-x-[var(--gap)] py-[clamp(1.25rem,2.4vw,2rem)] text-left transition-colors duration-300 hover:bg-[color-mix(in_srgb,var(--foreground)_4%,transparent)] lg:grid-cols-12"
                 >
-                  <p aria-hidden="true" className="pt-[0.3em] text-[length:var(--text-label)] tabular-nums text-muted-foreground lg:col-span-3">{String(index + 1).padStart(2, "0")}</p>
-                  <p className={cn("min-w-0 text-balance text-[length:var(--text-h3)] leading-[1.1] tracking-[var(--heading-tracking)] transition-colors duration-300 [overflow-wrap:anywhere] lg:col-span-7 lg:col-start-4", isOpen ? "text-foreground" : "text-muted-foreground group-hover:text-foreground")}>{item.title}</p>
+                  <p
+                    aria-hidden="true"
+                    className="pt-[0.3em] font-mono text-xs tabular-nums text-muted-foreground lg:col-span-2"
+                  >
+                    {String(index + 1).padStart(2, "0")}
+                  </p>
+                  
+                  <p
+                    className={cn(
+                      "min-w-0 font-heading text-[length:var(--text-h3)] font-normal leading-[1.25] tracking-tight transition-colors duration-300 lg:col-span-8 lg:col-start-3",
+                      isOpen ? "text-[var(--primary-cta)]" : "text-foreground group-hover:text-[var(--primary-cta)]"
+                    )}
+                  >
+                    {item.title}
+                  </p>
+
                   <motion.svg
                     viewBox="0 0 12 12"
                     aria-hidden="true"
                     animate={{ rotate: isOpen ? 45 : 0 }}
-                    transition={{ duration: reduce ? 0 : kit.base, ease: kit.ease }}
-                    className="mt-[0.35em] size-3.5 shrink-0 justify-self-end lg:col-span-2 lg:col-start-11"
+                    transition={{ duration: reduce ? 0 : 0.4, ease }}
+                    className="mt-[0.35em] size-4 shrink-0 justify-self-end text-[var(--primary-cta)] lg:col-span-2 lg:col-start-11"
                   >
                     <path d="M6 0v12M0 6h12" stroke="currentColor" strokeWidth="1.4" />
                   </motion.svg>
                 </button>
+
                 <AnimatePresence initial={false}>
                   {isOpen && (
                     <motion.div
@@ -78,11 +130,13 @@ const FaqCrossAccordion = ({
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: "auto", opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: reduce ? 0 : kit.base, ease: kit.ease }}
+                      transition={{ duration: reduce ? 0 : 0.5, ease }}
                       className="overflow-hidden"
                     >
                       <div className="grid grid-cols-[2.5rem_1fr] gap-x-[var(--gap)] pb-[clamp(1.5rem,2.4vw,2rem)] lg:grid-cols-12">
-                        <p className="col-start-2 max-w-[34rem] text-balance text-[length:var(--text-body)] leading-[1.55] text-muted-foreground lg:col-span-6 lg:col-start-4">{item.description}</p>
+                        <p className="col-start-2 max-w-[38rem] text-xs text-muted-foreground font-light leading-relaxed lg:col-span-8 lg:col-start-3">
+                          {item.description}
+                        </p>
                       </div>
                     </motion.div>
                   )}
@@ -91,9 +145,8 @@ const FaqCrossAccordion = ({
             );
           })}
         </ul>
+
       </div>
     </section>
   );
-};
-
-export default FaqCrossAccordion;
+}

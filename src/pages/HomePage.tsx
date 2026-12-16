@@ -1,200 +1,93 @@
-import HeroGlassCube from "@/components/sections/hero/HeroGlassCube";
-import AboutGlowStatement from "@/components/sections/about/AboutGlowStatement";
-import ServicesGlassFacets from "@/components/sections/features/ServicesGlassFacets";
+import AtlantaHeroSection from "@/components/sections/atlanta/AtlantaHeroSection";
+import LightingSystemSection from "@/components/sections/atlanta/LightingSystemSection";
+import WhyChooseUsSection from "@/components/sections/atlanta/WhyChooseUsSection";
+import ProjectGallerySection from "@/components/sections/atlanta/ProjectGallerySection";
+import LeadFormSection from "@/components/sections/atlanta/LeadFormSection";
 import TestimonialGlassQuotes from "@/components/sections/testimonial/TestimonialGlassQuotes";
 import FaqCrossAccordion from "@/components/sections/faq/FaqCrossAccordion";
-import ContactGlassForm from "@/components/sections/contact/ContactGlassForm";
-import FacetGlowBackdrop from "@/components/kit/FacetGlowBackdrop";
-import LoaderGlowRise from "@/components/loaders/LoaderGlowRise";
 
 export default function HomePage() {
   return (
     <>
-      <FacetGlowBackdrop
-
-      />
-
-      <LoaderGlowRise
-        wordmark={[
-          "LuminaRoof"
-        ]}
-        introDelay={1.3}
-      />
-
-      <div id="home" data-webild-section="HeroGlassCube" data-webild-section-id="HeroGlassCube-1" data-section="home">
-        <HeroGlassCube
-          titleLines={[
-            {
-              text: "Elegant roof"
-            },
-            {
-              text: "lighting systems"
-            }
-          ]}
-          primaryButton={{
-            text: "Explore Systems",
-            href: "#services"
-          }}
-          tag="Smart Lighting"
-          statement="Brilliance engineered for your home."
-          label="Permanent Lighting"
-          description="Smart and durable roofline lighting designed to elevate your curb appeal."
-          shape="cube"
-          introDelay={1.3}
-        />
+      <div id="home" data-webild-section="AtlantaHeroSection" data-section="home">
+        <AtlantaHeroSection />
       </div>
 
-      <div id="about" data-webild-section="AboutGlowStatement" data-webild-section-id="AboutGlowStatement-1" data-section="about">
-        <AboutGlowStatement
-          tag="Our Philosophy"
-          title="Lighting That Enhances Your Architecture. We specialize in custom-fit low-profile LED systems that disappear during the day and illuminate your roofline at night."
-          items={[
-            {
-              title: "15+ Years Experience",
-              description: "Fifteen years designing clean architectural lighting built to withstand harsh weather year-round."
-            },
-            {
-              title: "500+ Home Installations",
-              description: "Over five hundred residences enhanced with discrete tracks and customizable smart light scenes."
-            }
-          ]}
-          imageSrc="https://img.b2bpic.net/free-photo/gray-building-with-hall-lights-that-are-turned_250224-82.jpg"
-          imageAlt="modern building exterior with accent lighting"
-          primaryButton={{
-            text: "Explore Services",
-            href: "#services"
-          }}
-        />
+      <div id="system-preview" data-webild-section="LightingSystemSection" data-section="system">
+        <LightingSystemSection />
       </div>
 
-      <div id="services" data-webild-section="ServicesGlassFacets" data-webild-section-id="ServicesGlassFacets-1" data-section="services">
-        <ServicesGlassFacets
-          tag="Why Lumina"
-          title="Engineered for Excellence"
-          description="Beyond beauty, our lighting systems provide reliability, efficiency, and full architectural control for modern homes."
-          items={[
-            {
-              title: "Objects",
-              description: "Vases, bowls and weights in small runs of fifty.",
-              imageSrc: "https://images.pexels.com/photos/1566308/pexels-photo-1566308.jpeg?auto=compress&w=900",
-              imageAlt: "A ceramic piece on a counter",
-              href: "#"
-            },
-            {
-              title: "Lighting",
-              description: "Cast glass shades that colour a room from inside.",
-              imageSrc: "https://images.pexels.com/photos/9218551/pexels-photo-9218551.jpeg?auto=compress&w=900",
-              imageAlt: "A minimal desk by a big window",
-              href: "#"
-            },
-            {
-              title: "Commissions",
-              description: "One piece, made for one space, from the first sketch.",
-              imageSrc: "https://images.pexels.com/photos/4968683/pexels-photo-4968683.jpeg?auto=compress&w=900",
-              imageAlt: "Colour swatches on marble",
-              href: "#"
-            }
-          ]}
-        />
+      <div id="why-us" data-webild-section="WhyChooseUsSection" data-section="why-us">
+        <WhyChooseUsSection />
       </div>
 
-      <div id="testimonial" data-webild-section="TestimonialGlassQuotes" data-webild-section-id="TestimonialGlassQuotes-1" data-section="testimonial">
+      <div id="gallery-preview" data-webild-section="ProjectGallerySection" data-section="gallery">
+        <ProjectGallerySection />
+      </div>
+
+      <div id="testimonials" data-webild-section="TestimonialGlassQuotes" data-section="testimonials">
         <TestimonialGlassQuotes
-          tag="Client Stories"
-          title="What Our Homeowners Say"
+          tag="Homeowner Experiences"
+          title="What North Atlanta Homeowners Say"
+          description="Read why homeowners in Marietta, Buckhead, Alpharetta, and Sandy Springs trust Atlanta Permanent Lights."
           items={[
             {
-              quote: "The system completely transformed our home exterior. It is subtle during the day and breathtaking at night.",
-              name: "James Brooks",
-              role: "Homeowner",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-modern-man-cleaning-doing-household-chores_23-2151468746.jpg",
-              imageAlt: "man cleaning modern light bulbs"
+              quote: "The system completely transformed our Marietta home exterior. During the day you literally can't see the tracks, but at night it looks like a 5-star luxury resort. Never getting on a ladder again!",
+              name: "David & Sarah Miller",
+              role: "Marietta Homeowners",
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-couple-playing-together-bedroom_1150-12013.jpg",
+              imageAlt: "Happy Couple Playing together in the bedroom",
             },
             {
-              quote: "Finally, a lighting solution that compliments modern architectural lines seamlessly without bulky fixtures.",
-              name: "Leah Shaw",
-              role: "Homeowner",
-              imageSrc: "https://img.b2bpic.net/free-photo/pretty-woman-drinking-wine-rooftop-dawn_23-2148266897.jpg",
-              imageAlt: "Pretty woman drinking wine on rooftop at dawn"
+              quote: "We love switching from warm architectural white during the week to Falcons red on Game Day and red, white, and blue for the 4th of July. The smartphone app is super easy to use.",
+              name: "Marcus Vance",
+              role: "Buckhead Estate Owner",
+              imageSrc: "https://img.b2bpic.net/free-photo/smiling-businessman-working-his-office-businessperson-professional-environment_482257-32722.jpg",
+              imageAlt: "Smiling Businessman working in his office. Businessperson in professional environment",
             },
             {
-              quote: "Changing light colors for holidays or sports games through the smart app is incredibly fun and intuitive.",
-              name: "Andre Okafor",
-              role: "Homeowner",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-drinking-coffee-night_1157-16834.jpg",
-              imageAlt: "woman drinking coffee at night"
+              quote: "The installation was flawless and done in a single afternoon. The custom trim color matched our soffits perfectly. Best upgrade we have ever made to our house.",
+              name: "Elena Rostova",
+              role: "Alpharetta Homeowner",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-confident-businesswoman-smiling_23-2148452708.jpg",
+              imageAlt: "Portrait of confident businesswoman smiling",
             },
-            {
-              quote: "Adding permanent architectural roofline lighting was the best upgrade for our curb appeal by far.",
-              name: "Jessica Coleman",
-              role: "Homeowner",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-outside-night-street-with-lights_1303-17056.jpg",
-              imageAlt: "Young woman outside the night street with lights"
-            }
           ]}
         />
       </div>
 
-      <div id="faq" data-webild-section="FaqCrossAccordion" data-webild-section-id="FaqCrossAccordion-1" data-section="faq">
+      <div id="faq" data-webild-section="FaqCrossAccordion" data-section="faq">
         <FaqCrossAccordion
-          tag="Common Questions"
+          tag="Frequently Asked Questions"
           title="Everything You Need to Know"
-          description="Answers to common queries regarding our permanent roofline lighting systems."
+          description="Common questions about our commercial permanent roofline lighting systems in Atlanta."
           items={[
+            {
+              title: "Are the lights visible on my house during the daytime?",
+              description: "No! Our custom aluminum track system is engineered to fit snugly under your soffit and fascia. We custom color-match the aluminum channel to your exact trim color (White, Bronze, Black, Ivory, etc.) so it remains virtually invisible during the day."
+            },
+            {
+              title: "What makes this different from temporary Christmas lights?",
+              description: "Temporary Christmas lights are plastic strands held by clips that must be put up and taken down annually. Atlanta Permanent Lights is a commercial-grade, IP68 waterproof architectural lighting system installed once permanently. It gives you 2700K warm white everyday lighting plus millions of holiday and sports colors at the push of a button."
+            },
+            {
+              title: "How do I control the light colors and schedules?",
+              description: "Everything is controlled through our free iOS and Android mobile app. You can pick preset themes (Christmas, 4th of July, Falcons, Bulldogs), customize individual light colors, adjust brightness, set automatic timers, or build dynamic color-changing animations."
+            },
             {
               title: "How long does installation take?",
-              description: "Most residential roofline installations are completed in a single day by our certified technicians."
+              description: "Most residential roofline installations are completed in a single day by our certified installation team, with zero disruption to your daily routine."
             },
             {
-              title: "Is the system visible during the day?",
-              description: "Our low-profile tracks are custom color-matched to your soffit, making them virtually invisible when turned off."
-            },
-            {
-              title: "Are the lights weather-proof?",
-              description: "Yes, our systems carry an IP68 waterproof rating, engineered to endure heavy rain, snow, ice, and extreme thermal changes."
-            },
-            {
-              title: "Can I control individual lights and colors?",
-              description: "Yes, every architectural bulb is individually addressable through our smartphone app, allowing custom schedules and scenes."
-            },
-            {
-              title: "What is the expected lifespan of the lighting system?",
-              description: "Our commercial-grade LEDs are rated for up to 50,000 operational hours and backed by a comprehensive multi-year warranty."
+              title: "What warranty and service support do you offer?",
+              description: "We provide a comprehensive multi-year warranty on all lights, tracks, controllers, and wiring. Because we are locally based in North Atlanta, direct service and support are always just a phone call away at (404) 445-8837."
             }
           ]}
         />
       </div>
 
-      <div id="contact" data-webild-section="ContactGlassForm" data-webild-section-id="ContactGlassForm-1" data-section="contact">
-        <ContactGlassForm
-          title="Request Your Custom Consultation"
-          fields={[
-            {
-              name: "name",
-              label: "Full Name",
-              type: "text",
-              placeholder: "Enter your full name"
-            },
-            {
-              name: "email",
-              label: "Email Address",
-              type: "email",
-              placeholder: "name@example.com"
-            },
-            {
-              name: "message",
-              label: "Project Details",
-              type: "textarea",
-              placeholder: "Tell us about your home"
-            }
-          ]}
-          buttonText="Request Consultation"
-          successText="Thank you. Our lighting specialist will contact you within 24 hours."
-          imageSrc="https://img.b2bpic.net/free-photo/full-shot-man-sitting-roof_23-2149343640.jpg"
-          imageAlt="Full shot man sitting on roof"
-          sendingText="Sending request..."
-          errorText="Unable to send. Please try again."
-        />
+      <div id="contact-section" data-webild-section="LeadFormSection" data-section="contact">
+        <LeadFormSection />
       </div>
     </>
   );
