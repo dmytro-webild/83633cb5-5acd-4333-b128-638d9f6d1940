@@ -53,8 +53,8 @@ export default function AtlantaHeroSection() {
       {/* Background Soft Studio Glow & Dusk Luxury Residence */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85"
-          alt="Luxury home with permanent roofline lighting at dusk"
+          src="https://img.b2bpic.net/free-photo/wall-elegant-electricity-decor-background_1203-5160.jpg"
+          alt="wall elegant electricity decor background"
           className="h-full w-full object-cover object-center opacity-25"
         />
         <div
@@ -168,8 +168,8 @@ export default function AtlantaHeroSection() {
           {/* House Graphic in Capsule Frame */}
           <div className="relative h-64 sm:h-72 rounded-2xl overflow-hidden border border-border/80 bg-black mb-5">
             <img
-              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
-              alt="Luxury residence illuminated by permanent architectural lighting"
+              src="https://img.b2bpic.net/free-photo/3d-modern-lighting-lamp-design_23-2151047590.jpg"
+              alt="3d modern lighting lamp design"
               className="h-full w-full object-cover opacity-60"
             />
 
