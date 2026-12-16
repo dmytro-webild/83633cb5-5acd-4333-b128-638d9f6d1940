@@ -1,94 +1,204 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { motion, useScroll, useTransform } from "motion/react";
+import { AnimatePresence, animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
+import { Phone } from "lucide-react";
+
+type NavItem = { name: string; href: string };
+type Button = { text: string; href: string };
 
 type NavbarCrossMarkProps = {
   brand?: string;
-  navItems?: { name: string; href: string }[];
-  primaryButton?: { text: string; href: string };
+  navItems?: NavItem[];
+  primaryButton?: Button;
   className?: string;
 };
 
+const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797421109383-xdelxqct.png";
+
 export default function NavbarCrossMark({
-  brand = "Facet",
   navItems = [
-    { name: "Glass", href: "#home" },
-    { name: "Journal", href: "#journal" },
-    { name: "Studio", href: "#about" },
-    { name: "Shop", href: "#shop" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", href: "/" },
+    { name: "Our System", href: "/system" },
+    { name: "Project Gallery", href: "/gallery" },
+    { name: "About Us", href: "/about" },
+    { name: "Contact", href: "/contact" },
   ],
-  primaryButton,
+  primaryButton = { text: "Request Free Estimate", href: "/contact" },
   className,
 }: NavbarCrossMarkProps) {
+  const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
-  const panelRef = useRef<HTMLElement>(null);
-  useMenuDialog(open, panelRef, () => setOpen(false), false);
+  const panelRef = useRef<HTMLDivElement>(null);
+  useMenuDialog(open, panelRef, () => setOpen(false));
+
   const { scrollY } = useScroll();
-  const shade = useTransform(scrollY, [0, 120], [0, 1]);
+  const shift = useMotionValue(0);
+  const hidden = useRef(false);
+  const last = useRef(0);
+
+  useMotionValueEvent(scrollY, "change", (value) => {
+    const delta = value - last.current;
+    last.current = value;
+    if (Math.abs(delta) < 4) return;
+    const hide = !reduce && value > 160 && delta > 0;
+    if (hide === hidden.current) return;
+    hidden.current = hide;
+    animate(shift, hide ? -110 : 0, { duration: 0.6, ease: [0.19, 1, 0.22, 1] });
+  });
+
+  const y = useTransform(shift, (value) => `${value}%`);
 
   return (
-    <header ref={panelRef} className={`fixed inset-x-0 top-0 z-50 text-foreground ${className ?? ""}`}>
-      <div
-        aria-hidden="true"
-        onClick={() => setOpen(false)}
-        className={`fixed inset-0 bg-[color-mix(in_srgb,var(--background)_55%,transparent)] transition-opacity duration-500 ease-[var(--ease-out)] lg:hidden ${open ? "opacity-100" : "pointer-events-none opacity-0"}`}
-      />
-      <motion.div aria-hidden="true" style={{ opacity: open ? 1 : shade }} className="absolute inset-0 border-b border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] bg-[color-mix(in_srgb,var(--background)_82%,transparent)] backdrop-blur-[14px]" />
-      <div className="relative mx-auto flex h-[3.75rem] w-[var(--container)] items-center justify-between gap-6">
-        <a href="#home" className="flex items-center gap-2.5 text-[length:var(--text-small)] font-medium uppercase tracking-[0.14em]">
-          <svg viewBox="0 0 12 12" aria-hidden="true" className="size-[13px]">
-            <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" strokeWidth="1.6" />
-          </svg>
-          <p className="whitespace-nowrap">{brand}</p>
-        </a>
-        <div className="hidden items-center gap-7 lg:flex">
-          <nav aria-label="Main" className="flex items-center gap-6">
-            {navItems.map((item) => (
-              <a key={item.href + item.name} href={item.href} className="whitespace-nowrap text-[length:var(--text-small)] transition-opacity duration-300 hover:opacity-60">
-                {item.name}
-              </a>
-            ))}
-          </nav>
-          {primaryButton && (
-            <a href={primaryButton.href} className="btn-primary min-h-[2.375rem] px-5">
-              {primaryButton.text}
-            </a>
-          )}
-        </div>
-        <button
-          type="button"
-          aria-label={open ? "Close menu" : "Open menu"}
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-          className="relative -mr-2 flex h-11 w-[2.875rem] cursor-pointer items-center justify-center lg:hidden"
-        >
-          <div aria-hidden="true" className={`absolute h-[1.5px] w-[1.875rem] bg-current transition-transform duration-500 ease-[var(--ease-out)] ${open ? "rotate-45" : "-translate-y-[6px]"}`} />
-          <div aria-hidden="true" className={`absolute h-[1.5px] w-[1.875rem] bg-current transition-transform duration-500 ease-[var(--ease-out)] ${open ? "-rotate-45" : "translate-y-[6px]"}`} />
-        </button>
-      </div>
-      <div
-        inert={!open}
-        className={`absolute inset-x-0 top-full max-h-[calc(100svh-4.5rem)] overflow-y-auto pt-2 transition-[opacity,translate] duration-500 ease-[var(--ease-out)] lg:hidden ${open ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-2 opacity-0"}`}
+    <>
+      <motion.header
+        aria-label="Main"
+        initial={reduce ? false : { opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 1, ease: [0.19, 1, 0.22, 1], delay: 0.2 }}
+        style={{ y }}
+        className={`fixed inset-x-0 top-0 z-50 will-change-transform ${className ?? ""}`}
       >
-        <nav aria-label="Mobile" className="mx-auto flex w-[var(--container)] flex-col rounded-[var(--radius-card)] border border-[color-mix(in_srgb,var(--foreground)_12%,transparent)] bg-card p-2 shadow-[inset_0_1px_0_color-mix(in_srgb,var(--foreground)_10%,transparent)]">
-          {navItems.map((item, i) => (
-            <a key={item.href + item.name} href={item.href} onClick={() => setOpen(false)} className={`flex items-center justify-between rounded-[var(--radius)] px-3 py-3.5 text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] transition-colors duration-300 ${i < navItems.length - 1 ? "border-b border-[color-mix(in_srgb,var(--foreground)_10%,transparent)]" : ""} hover:bg-[color-mix(in_srgb,var(--foreground)_6%,transparent)]`}>
-              {item.name}
-              <svg viewBox="0 0 12 12" aria-hidden="true" className="size-[10px] opacity-50">
-                <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" strokeWidth="1.6" />
-              </svg>
-            </a>
-          ))}
-          {primaryButton && (
-            <a href={primaryButton.href} onClick={() => setOpen(false)} className="btn-primary mt-2 w-full">
-              {primaryButton.text}
-            </a>
-          )}
-        </nav>
-      </div>
-    </header>
+        <div className="absolute inset-0 border-b border-[color-mix(in_srgb,var(--foreground)_12%,transparent)] bg-[#090a0d]/90 backdrop-blur-md" />
+
+        <div className="relative mx-auto flex h-[4.75rem] w-[var(--container)] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] lg:h-[5.5rem]">
+          {/* Logo */}
+          <a href="/" className="flex items-center gap-3 transition-opacity hover:opacity-90">
+            <img
+              src={LOGO_URL}
+              alt="Atlanta Permanent Lights"
+              className="h-11 w-auto max-w-[210px] object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
+            />
+          </a>
+
+          {/* Nav Items */}
+          <div className="flex shrink-0 items-center gap-[clamp(1rem,2vw,2.5rem)]">
+            {navItems.length > 0 && (
+              <ul className="hidden items-center gap-[clamp(1rem,1.8vw,2rem)] lg:flex">
+                {navItems.map((item, i) => (
+                  <li key={`${i}-${item.href}`}>
+                    <a
+                      href={item.href}
+                      className="whitespace-nowrap text-[length:var(--text-body)] font-normal uppercase tracking-[0.05em] text-foreground transition-colors duration-300 hover:text-[var(--primary-cta)]"
+                    >
+                      {item.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            <div className="hidden items-center gap-4 border-l border-[color-mix(in_srgb,var(--foreground)_15%,transparent)] pl-5 lg:flex">
+              <a
+                href="tel:4044458837"
+                className="flex items-center gap-2 text-xs font-medium tracking-wider text-[var(--primary-cta)] transition-colors hover:text-[#f7e8b5]"
+              >
+                <Phone className="size-3.5" />
+                <span>(404) 445-8837</span>
+              </a>
+
+              {primaryButton && (
+                <a href={primaryButton.href} className="btn-primary min-h-[2.75rem] py-[0.25rem] pl-[1.125rem] pr-[0.25rem] text-xs">
+                  <span className="btn-label">{primaryButton.text}</span>
+                </a>
+              )}
+            </div>
+
+            {/* Mobile Menu Toggle */}
+            <div className="flex items-center gap-2.5 lg:hidden">
+              <a
+                href="tel:4044458837"
+                aria-label="Call Atlanta Permanent Lights"
+                className="flex size-10 items-center justify-center rounded-full border border-[color-mix(in_srgb,var(--primary-cta)_40%,transparent)] bg-[color-mix(in_srgb,var(--primary-cta)_15%,transparent)] text-[var(--primary-cta)]"
+              >
+                <Phone className="size-4" />
+              </a>
+
+              <button
+                type="button"
+                aria-expanded={open}
+                aria-label={open ? "Close Menu" : "Open Menu"}
+                onClick={() => setOpen((value) => !value)}
+                className="flex size-[2.75rem] flex-col items-center justify-center gap-[0.3rem] rounded-full text-foreground shadow-[inset_0_0_0_1px_color-mix(in_srgb,currentColor_45%,transparent)]"
+              >
+                <div aria-hidden="true" className={`h-px w-[1rem] bg-current transition-transform duration-300 ${open ? "rotate-45 translate-y-[3px]" : ""}`} />
+                <div aria-hidden="true" className={`h-px w-[1rem] bg-current transition-transform duration-300 ${open ? "-rotate-45 -translate-y-[3px]" : ""}`} />
+              </button>
+            </div>
+          </div>
+        </div>
+      </motion.header>
+
+      {/* Mobile Drawer Panel */}
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            key="panel"
+            ref={panelRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Mobile Navigation"
+            initial={reduce ? { opacity: 0 } : { opacity: 0, y: "-3vh" }}
+            animate={{ opacity: 1, y: "0vh" }}
+            exit={reduce ? { opacity: 0 } : { opacity: 0, y: "-3vh" }}
+            transition={{ duration: 0.6, ease: [0.19, 1, 0.22, 1] }}
+            className="fixed inset-0 z-[70] flex flex-col bg-background text-foreground lg:hidden"
+          >
+            <div className="mx-auto flex h-[4.75rem] w-[var(--container)] shrink-0 items-center justify-between">
+              <a href="/" onClick={() => setOpen(false)}>
+                <img src={LOGO_URL} alt="Atlanta Permanent Lights" className="h-10 w-auto object-contain" />
+              </a>
+              <button
+                type="button"
+                onClick={() => setOpen(false)}
+                aria-label="Close menu"
+                className="flex size-[2.75rem] items-center justify-center rounded-full shadow-[inset_0_0_0_1px_color-mix(in_srgb,currentColor_45%,transparent)]"
+              >
+                <div aria-hidden="true" className="relative size-[1rem]">
+                  <div className="absolute left-0 top-1/2 h-px w-full rotate-45 bg-current" />
+                  <div className="absolute left-0 top-1/2 h-px w-full -rotate-45 bg-current" />
+                </div>
+              </button>
+            </div>
+
+            <div className="mx-auto h-px w-[var(--container)] bg-foreground/15" />
+
+            <ul className="mx-auto mt-[clamp(2rem,6svh,4rem)] flex w-[var(--container)] flex-col gap-[1rem] overflow-y-auto">
+              {navItems.map((item, i) => (
+                <li key={`${i}-${item.href}`} className="border-b border-border/40 pb-3">
+                  <motion.a
+                    href={item.href}
+                    onClick={() => setOpen(false)}
+                    initial={reduce ? false : { y: "105%" }}
+                    animate={{ y: "0%" }}
+                    transition={{ duration: 0.8, ease: [0.19, 1, 0.22, 1], delay: 0.1 + i * 0.05 }}
+                    className="block font-heading text-[length:var(--text-h2)] leading-[1] text-foreground hover:text-[var(--primary-cta)]"
+                  >
+                    {item.name}
+                  </motion.a>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mx-auto mt-auto flex w-[var(--container)] flex-col gap-3 pb-[max(var(--gutter),env(safe-area-inset-bottom))] pt-[2rem]">
+              <a
+                href="tel:4044458837"
+                className="flex items-center justify-center gap-2 rounded-full border border-border p-3 text-xs font-medium text-[var(--primary-cta)]"
+              >
+                <Phone className="size-4" />
+                <span>Call (404) 445-8837</span>
+              </a>
+
+              {primaryButton && (
+                <a href={primaryButton.href} onClick={() => setOpen(false)} className="btn-primary w-full justify-between">
+                  <span className="btn-label">{primaryButton.text}</span>
+                </a>
+              )}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
   );
 }
