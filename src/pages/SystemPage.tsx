@@ -91,8 +91,8 @@ export default function SystemPage() {
               <div className="relative max-w-md w-full rounded-2xl border border-border bg-[#101218] p-6 shadow-2xl">
                 <div className="aspect-[4/3] rounded-xl overflow-hidden border border-border/80 mb-4 relative">
                   <img
-                    src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80"
-                    alt="Smartphone controlling exterior smart lighting"
+                    src="https://img.b2bpic.net/free-photo/person-sitting-house-with-automation-light-system_482257-9704.jpg"
+                    alt="Person sitting in house with automation light system"
                     className="h-full w-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
