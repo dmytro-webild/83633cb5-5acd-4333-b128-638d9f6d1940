@@ -100,8 +100,8 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl overflow-hidden border border-border/80 shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
-                  alt="Atlanta Permanent Lights Luxury Home Installation"
+                  src="https://img.b2bpic.net/free-photo/modern-building-exterior-night-with-warm-uplighting_84443-74861.jpg"
+                  alt="Modern Building Exterior at Night with Warm Uplighting"
                   className="w-full h-80 object-cover"
                 />
                 <div className="p-6 bg-card border-t border-border flex items-center justify-between text-xs">
