@@ -100,7 +100,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "warm-white",
     categoryLabel: "Warm White Architectural",
     location: "Smyrna, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/couple-embracing-each-other-while-outdoors-night_23-2149215097.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797613221558-lcvi425l.jpg",
     imageAlt: "Couple embracing each other while outdoors at night",
     accentColor: "#fef08a",
   },
