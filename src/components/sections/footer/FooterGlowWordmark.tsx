@@ -67,7 +67,7 @@ export default function FooterGlowWordmark({
               />
             </a>
             
-            <p className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] leading-tight -mt-2">
+            <p className="font-mono text-xs uppercase font-bold tracking-[0.2em] text-[var(--primary-cta)] mt-1">
               Architectural Illumination
             </p>
 

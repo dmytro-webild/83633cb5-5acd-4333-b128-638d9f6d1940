@@ -18,7 +18,7 @@ export default function LeadFormSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease }}
-            className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] mb-1"
+            className="font-mono text-xs uppercase font-bold tracking-[0.22em] text-[var(--primary-cta)] mb-2"
           >
             Zero-Obligation Consultation
           </motion.p>
@@ -64,7 +64,7 @@ export default function LeadFormSection() {
                 href="tel:4044458837"
                 className="group flex items-center gap-4 p-4 rounded-2xl border border-[color-mix(in_srgb,var(--primary-cta)_40%,transparent)] bg-[color-mix(in_srgb,var(--primary-cta)_10%,transparent)] transition-all hover:bg-[color-mix(in_srgb,var(--primary-cta)_20%,transparent)]"
               >
-                <div className="size-12 rounded-full bg-[var(--primary-cta)] text-black flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <div className="size-12 rounded-full bg-[var(--primary-cta)] text-white flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                   <Phone className="size-5" />
                 </div>
                 <div>

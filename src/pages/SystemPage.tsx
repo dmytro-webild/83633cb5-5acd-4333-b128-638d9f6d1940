@@ -10,7 +10,7 @@ export default function SystemPage() {
   return (
     <>
       {/* System Hero Header */}
-      <section className="relative pt-28 pb-16 bg-[#07080a] text-foreground border-b border-border/70 overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-[var(--background)] text-foreground border-b border-border/70 overflow-hidden">
         <div className="mx-auto w-[var(--container)]">
           <div className="max-w-3xl flex flex-col gap-5">
             <div className="flex items-center gap-3">
@@ -44,7 +44,7 @@ export default function SystemPage() {
       </div>
 
       {/* App & Automation Spotlight */}
-      <section id="app-control" className="py-20 bg-[#060709] text-foreground">
+      <section id="app-control" className="py-20 bg-[var(--muted)] text-foreground">
         <div className="mx-auto w-[var(--container)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
@@ -89,7 +89,7 @@ export default function SystemPage() {
             </div>
 
             <div className="lg:col-span-6 flex justify-center">
-              <div className="relative max-w-md w-full rounded-2xl border border-border bg-[#101218] p-6 shadow-2xl">
+              <div className="relative max-w-md w-full rounded-2xl border border-border bg-card p-6 shadow-xl">
                 <div className="aspect-[4/3] rounded-xl overflow-hidden border border-border/80 mb-4 relative">
                   <img
                     src="https://img.b2bpic.net/free-photo/person-sitting-house-with-automation-light-system_482257-9704.jpg"

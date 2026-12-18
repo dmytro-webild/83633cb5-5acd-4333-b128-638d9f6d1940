@@ -8,7 +8,7 @@ export default function ContactPage() {
   return (
     <>
       {/* Contact Header */}
-      <section className="relative pt-28 pb-16 bg-[#07080a] text-foreground border-b border-border/70 overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-[var(--background)] text-foreground border-b border-border/70 overflow-hidden">
         <div className="mx-auto w-[var(--container)]">
           <div className="max-w-3xl flex flex-col gap-5">
             <div className="flex items-center gap-3">

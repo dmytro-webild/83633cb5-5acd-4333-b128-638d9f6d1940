@@ -61,7 +61,7 @@ export default function FaqCrossAccordion({
         <div className="grid grid-cols-1 gap-y-4 lg:grid-cols-12 lg:gap-x-[var(--gap)] items-end mb-12">
           {tag && (
             <div className="lg:col-span-3">
-              <p className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] leading-none">
+              <p className="font-mono text-xs uppercase font-bold tracking-[0.22em] text-[var(--primary-cta)] leading-none mb-2">
                 {tag}
               </p>
             </div>

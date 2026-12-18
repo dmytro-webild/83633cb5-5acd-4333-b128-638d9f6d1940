@@ -148,15 +148,15 @@ export default function AtlantaHeroSection() {
             background: `radial-gradient(ellipse 70% 60% at 50% 30%, ${activeAccent}25 0%, transparent 70%)`,
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#090a0d]/90 via-[#090a0d]/70 to-[#090a0d]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[var(--background)]/80 via-[var(--background)]/60 to-[var(--background)]" />
       </div>
 
-      {/* Ghost Background Script Accent */}
+      {/* Ghost Background Headline Watermark */}
       <p
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[length:calc(var(--text-display)*1.9)] leading-none text-accent/10 font-script select-none"
+        className="pointer-events-none absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-[length:calc(var(--text-display)*1.4)] leading-none text-foreground/5 font-heading font-extrabold uppercase tracking-widest select-none"
       >
-        atlanta
+        ATLANTA
       </p>
 
       <div className="relative z-10 mx-auto w-[var(--container)]">
@@ -166,29 +166,31 @@ export default function AtlantaHeroSection() {
           initial={reduce ? false : { opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 text-center"
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mb-8 text-center"
         >
           <TransparentLogo
             src={LOGO_URL}
             alt="Atlanta Permanent Lights"
-            className="h-16 w-auto object-contain drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]"
+            className="h-20 sm:h-24 md:h-28 w-auto object-contain drop-shadow-[0_4px_24px_rgba(217,119,6,0.25)]"
           />
-          <span className="hidden sm:inline-block h-8 w-px bg-border/60" />
-          <div className="flex flex-col text-left">
-            <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-[var(--primary-cta)] font-mono">Atlanta Permanent Lights</span>
-            <span className="text-xs text-muted-foreground font-sans"></span>
+          <span className="hidden sm:inline-block h-10 sm:h-12 w-px bg-border/80" />
+          <div className="flex flex-col text-center sm:text-left">
+            <span className="text-sm sm:text-base md:text-lg uppercase font-bold tracking-[0.22em] text-[var(--foreground)] font-mono">
+              Atlanta Permanent Lights
+            </span>
+            <span className="text-xs text-muted-foreground font-mono uppercase tracking-wider"></span>
           </div>
         </motion.div>
 
-        {/* Script Accent Subhead */}
+        {/* Accent Subhead */}
         <motion.div
           initial={reduce ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.1, ease, delay: 0.1 }}
-          className="text-center mb-2"
+          className="text-center mb-3"
         >
-          <p className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] leading-snug">
-            Premium Permanent Lighting. Designed for Every Occasion.
+          <p className="font-mono text-xs sm:text-sm font-semibold uppercase tracking-[0.25em] text-[var(--primary-cta)] leading-snug">
+            Premium Permanent Lighting • Designed for Every Occasion
           </p>
         </motion.div>
 
@@ -348,7 +350,7 @@ export default function AtlantaHeroSection() {
             </svg>
 
             {/* Bottom Status Overlay */}
-            <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between px-4 py-2.5 rounded-xl bg-black/80 backdrop-blur-md text-xs border border-white/10">
+            <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between px-4 py-2.5 rounded-xl bg-card/90 backdrop-blur-md text-xs border border-border text-foreground shadow-md">
               <div className="flex items-center gap-2">
                 <span
                   className="size-3 rounded-full animate-pulse"

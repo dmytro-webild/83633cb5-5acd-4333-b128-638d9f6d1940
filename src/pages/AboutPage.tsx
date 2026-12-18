@@ -36,7 +36,7 @@ export default function AboutPage() {
   return (
     <>
       {/* About Header */}
-      <section className="relative pt-28 pb-16 bg-[#07080a] text-foreground border-b border-border/70 overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-[var(--background)] text-foreground border-b border-border/70 overflow-hidden">
         <div className="mx-auto w-[var(--container)]">
           <div className="max-w-3xl flex flex-col gap-5">
             <div className="flex items-center gap-3">
@@ -56,7 +56,7 @@ export default function AboutPage() {
       </section>
 
       {/* Story & Mission Section */}
-      <section className="py-20 bg-[#090a0d] text-foreground">
+      <section className="py-20 bg-[var(--muted)] text-foreground">
         <div className="mx-auto w-[var(--container)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
@@ -120,7 +120,7 @@ export default function AboutPage() {
       </section>
 
       {/* 5-Step Process */}
-      <section className="py-20 bg-[#060709] text-foreground border-t border-border/60">
+      <section className="py-20 bg-[var(--background)] text-foreground border-t border-border/60">
         <div className="mx-auto w-[var(--container)]">
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs uppercase tracking-widest font-semibold px-4 py-1.5 rounded-full border border-[var(--primary-cta)]/40 bg-[var(--primary-cta)]/10 text-[var(--primary-cta)] mb-4">

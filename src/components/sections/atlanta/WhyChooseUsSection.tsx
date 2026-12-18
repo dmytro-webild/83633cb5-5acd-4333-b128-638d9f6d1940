@@ -16,7 +16,7 @@ export default function WhyChooseUsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease }}
-            className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] mb-1"
+            className="font-mono text-xs uppercase font-bold tracking-[0.22em] text-[var(--primary-cta)] mb-2"
           >
             Excellence & Distinction
           </motion.p>
