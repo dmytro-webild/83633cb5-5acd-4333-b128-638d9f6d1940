@@ -197,7 +197,7 @@ export default function WhyChooseUsSection() {
           </div>
 
           <div className="mt-10 text-center">
-            <a href="/contact" className="btn-primary">
+            <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="btn-primary">
               <span className="btn-label">Get Your Free Custom Quote</span>
             </a>
           </div>

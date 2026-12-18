@@ -22,7 +22,7 @@ export default function FooterGlowWordmark({
         { text: "Our System", href: "/system" },
         { text: "Project Gallery", href: "/gallery" },
         { text: "About Us", href: "/about" },
-        { text: "Request Free Estimate", href: "/contact" },
+        { text: "Request Free Estimate", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
       ],
     },
     {
@@ -38,11 +38,11 @@ export default function FooterGlowWordmark({
     {
       title: "Service Areas",
       links: [
-        { text: "Marietta & Cobb County", href: "/contact" },
-        { text: "North Atlanta & Buckhead", href: "/contact" },
-        { text: "Alpharetta & Roswell", href: "/contact" },
-        { text: "Sandy Springs & Dunwoody", href: "/contact" },
-        { text: "Johns Creek & Cumming", href: "/contact" },
+        { text: "Marietta & Cobb County", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
+        { text: "North Atlanta & Buckhead", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
+        { text: "Alpharetta & Roswell", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
+        { text: "Sandy Springs & Dunwoody", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
+        { text: "Johns Creek & Cumming", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
       ],
     },
   ],
@@ -144,7 +144,7 @@ export default function FooterGlowWordmark({
         <div className="pt-6 border-t border-border/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground font-sans">
           <p className="font-light">{copyright}</p>
           <div className="flex items-center gap-6">
-            <a href="/contact" className="hover:text-foreground font-light">Request Free Estimate</a>
+            <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="hover:text-foreground font-light">Request Free Estimate</a>
             <a href="tel:4044458837" className="font-mono text-[var(--primary-cta)] hover:underline">(404) 445-8837</a>
           </div>
         </div>

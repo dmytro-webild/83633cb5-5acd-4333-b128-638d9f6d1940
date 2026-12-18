@@ -24,9 +24,9 @@ export default function NavbarCrossMark({
     { name: "Our System", href: "/system" },
     { name: "Project Gallery", href: "/gallery" },
     { name: "About Us", href: "/about" },
-    { name: "Contact", href: "/contact" },
+    { name: "Contact", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
   ],
-  primaryButton = { text: "Request Free Estimate", href: "/contact" },
+  primaryButton = { text: "Request Free Estimate", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
   className,
 }: NavbarCrossMarkProps) {
   const reduce = useReducedMotion();

@@ -9,5 +9,5 @@ export const routes: Route[] = [
   { path: '/system', label: 'Our System', pageFile: 'SystemPage' },
   { path: '/gallery', label: 'Project Gallery', pageFile: 'GalleryPage' },
   { path: '/about', label: 'About Us', pageFile: 'AboutPage' },
-  { path: '/contact', label: 'Contact', pageFile: 'ContactPage' },
+  { path: 'https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new', label: 'Contact', pageFile: 'ContactPage' },
 ];

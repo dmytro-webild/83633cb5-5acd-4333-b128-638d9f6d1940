@@ -88,7 +88,7 @@ export default function AboutPage() {
               </div>
 
               <div className="pt-4 flex items-center gap-4">
-                <a href="/contact" className="btn-primary text-xs px-6 py-3">
+                <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="btn-primary text-xs px-6 py-3">
                   Request Free Estimate
                 </a>
                 <a href="tel:4044458837" className="flex items-center gap-2 text-xs font-semibold text-[var(--primary-cta)]">

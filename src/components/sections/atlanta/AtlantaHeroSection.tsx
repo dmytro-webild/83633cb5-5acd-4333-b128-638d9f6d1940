@@ -221,7 +221,7 @@ export default function AtlantaHeroSection() {
           transition={{ duration: 1.2, ease, delay: 0.35 }}
           className="flex flex-wrap items-center justify-center gap-4 mb-16"
         >
-          <a href="/contact" className="btn-primary">
+          <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="btn-primary">
             <span className="btn-label">Request a Free Estimate</span>
           </a>
 
