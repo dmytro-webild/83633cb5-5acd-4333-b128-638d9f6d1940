@@ -40,7 +40,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "architectural",
     categoryLabel: "Front Elevation Detail",
     location: "Buckhead, Atlanta",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754962.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797611714616-gys0i6go.jpg",
     imageAlt: "Beautiful castle architecture",
     accentColor: "#d4af37",
   },
