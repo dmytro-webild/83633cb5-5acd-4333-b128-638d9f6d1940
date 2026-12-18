@@ -150,7 +150,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "patriotic",
     categoryLabel: "Fourth of July Colors",
     location: "Peachtree Corners, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/futuristic-casino-architecture_23-2150926869.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797614488345-zg7jcy5w.jpg",
     imageAlt: "Futuristic casino architecture",
     accentColor: "#3b82f6",
   },
