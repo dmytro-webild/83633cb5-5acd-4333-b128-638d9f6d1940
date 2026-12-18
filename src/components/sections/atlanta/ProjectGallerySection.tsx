@@ -318,7 +318,7 @@ export default function ProjectGallerySection() {
           <p className="text-xs text-muted-foreground mb-6 font-light leading-relaxed">
             Contact our team for a free on-site estimate and custom digital lighting preview of your home's roofline.
           </p>
-          <a href="/contact" className="btn-primary">
+          <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="btn-primary">
             <span className="btn-label">Request a Free Home Estimate</span>
           </a>
         </motion.div>
@@ -347,7 +347,7 @@ export default function ProjectGallerySection() {
               className="w-full h-auto max-h-[70vh] object-cover rounded-2xl mb-4"
             />
             <div className="flex justify-end px-2">
-              <a href="/contact" className="btn-primary min-h-[2.75rem] text-xs">
+              <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="btn-primary min-h-[2.75rem] text-xs">
                 <span className="btn-label">Get Estimate for Similar House</span>
               </a>
             </div>

@@ -27,7 +27,7 @@ export default function SystemPage() {
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
-              <a href="/contact" className="btn-primary text-xs px-6 py-3 font-semibold">
+              <a href="https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" className="btn-primary text-xs px-6 py-3 font-semibold">
                 Request Free Estimate
               </a>
               <a href="tel:4044458837" className="btn-secondary text-xs px-6 py-3">

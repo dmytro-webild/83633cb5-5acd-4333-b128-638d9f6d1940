@@ -12,9 +12,9 @@ export default function Layout() {
             { name: "Our System", href: "/system" },
             { name: "Project Gallery", href: "/gallery" },
             { name: "About Us", href: "/about" },
-            { name: "Contact", href: "/contact" },
+            { name: "Contact", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" },
           ]}
-          primaryButton={{ text: "Request Free Estimate", href: "/contact" }}
+          primaryButton={{ text: "Request Free Estimate", href: "https://clienthub.getjobber.com/hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/requests/4908614/new" }}
         />
       </header>
       <main className="flex-grow" data-button="default" data-card="glass" data-pattern="none">
