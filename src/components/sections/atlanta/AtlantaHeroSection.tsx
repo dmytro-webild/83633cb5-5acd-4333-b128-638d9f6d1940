@@ -176,7 +176,7 @@ export default function AtlantaHeroSection() {
           <span className="hidden sm:inline-block h-8 w-px bg-border/60" />
           <div className="flex flex-col text-left">
             <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-[var(--primary-cta)] font-mono">Atlanta Permanent Lights</span>
-            <span className="text-xs text-muted-foreground font-sans">Commercial Architectural Roofline Systems</span>
+            <span className="text-xs text-muted-foreground font-sans"></span>
           </div>
         </motion.div>
 
