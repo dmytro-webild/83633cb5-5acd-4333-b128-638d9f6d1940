@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { AnimatePresence, animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
 import { Phone } from "lucide-react";
+import { TransparentLogo } from "@/components/ui/TransparentLogo";
 
 type NavItem = { name: string; href: string };
 type Button = { text: string; href: string };
@@ -65,7 +66,7 @@ export default function NavbarCrossMark({
         <div className="relative mx-auto flex h-[4.75rem] w-[var(--container)] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] lg:h-[5.5rem]">
           {/* Logo */}
           <a href="/" className="flex items-center gap-3 transition-opacity hover:opacity-90">
-            <img
+            <TransparentLogo
               src={LOGO_URL}
               alt="Atlanta Permanent Lights"
               className="h-11 w-auto max-w-[210px] object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
@@ -147,7 +148,7 @@ export default function NavbarCrossMark({
           >
             <div className="mx-auto flex h-[4.75rem] w-[var(--container)] shrink-0 items-center justify-between">
               <a href="/" onClick={() => setOpen(false)}>
-                <img src={LOGO_URL} alt="Atlanta Permanent Lights" className="h-10 w-auto object-contain" />
+                <TransparentLogo src={LOGO_URL} alt="Atlanta Permanent Lights" className="h-10 w-auto object-contain" />
               </a>
               <button
                 type="button"

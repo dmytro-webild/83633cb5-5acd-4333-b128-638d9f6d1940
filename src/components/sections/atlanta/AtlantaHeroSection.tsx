@@ -1,6 +1,7 @@
 import { useState, useMemo } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { ShieldCheck, Phone, CheckCircle2, Sparkles, Palette, Check } from "lucide-react";
+import { TransparentLogo } from "@/components/ui/TransparentLogo";
 
 const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797421109383-xdelxqct.png";
 
@@ -167,7 +168,7 @@ export default function AtlantaHeroSection() {
           transition={{ duration: 1, ease }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 text-center"
         >
-          <img
+          <TransparentLogo
             src={LOGO_URL}
             alt="Atlanta Permanent Lights"
             className="h-16 w-auto object-contain drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]"
