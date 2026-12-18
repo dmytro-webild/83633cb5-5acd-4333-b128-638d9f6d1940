@@ -16,7 +16,7 @@ export interface GalleryItem {
 const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "g1",
-    title: "Marietta French Provincial Estate",
+    title: "Chick-fil-a",
     category: "warm-white",
     categoryLabel: "Warm White Architectural",
     location: "Marietta, GA",
