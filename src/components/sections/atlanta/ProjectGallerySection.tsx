@@ -50,7 +50,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "patriotic",
     categoryLabel: "Fourth of July Colors",
     location: "Sandy Springs, GA",
-    imageSrc: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797611618344-rj0q345x.jpg",
     imageAlt: "Red white and blue roofline lighting for 4th of July",
     accentColor: "#3b82f6",
   },
