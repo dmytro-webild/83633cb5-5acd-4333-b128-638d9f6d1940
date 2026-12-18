@@ -20,7 +20,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "warm-white",
     categoryLabel: "Warm White Architectural",
     location: "Marietta, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/view-from-ceiling-decorated-celebration-hall-with-round-tables_8353-10198.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797605297351-slznc0r2.jpg",
     imageAlt: "View from the ceiling of decorated celebration hall with round tables",
     accentColor: "#fef08a",
   },
