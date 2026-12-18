@@ -61,7 +61,7 @@ export default function NavbarCrossMark({
         style={{ y }}
         className={`fixed inset-x-0 top-0 z-50 will-change-transform ${className ?? ""}`}
       >
-        <div className="absolute inset-0 border-b border-[color-mix(in_srgb,var(--foreground)_12%,transparent)] bg-[#090a0d]/90 backdrop-blur-md" />
+        <div className="absolute inset-0 border-b border-border bg-[var(--background)]/90 backdrop-blur-md shadow-sm" />
 
         <div className="relative mx-auto flex h-[4.75rem] w-[var(--container)] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] lg:h-[5.5rem]">
           {/* Logo */}
@@ -69,7 +69,7 @@ export default function NavbarCrossMark({
             <TransparentLogo
               src={LOGO_URL}
               alt="Atlanta Permanent Lights"
-              className="h-11 w-auto max-w-[210px] object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
+              className="h-13 sm:h-15 w-auto max-w-[250px] object-contain drop-shadow-[0_2px_12px_rgba(217,119,6,0.2)]"
             />
           </a>
 

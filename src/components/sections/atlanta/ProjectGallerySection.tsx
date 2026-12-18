@@ -146,7 +146,7 @@ export default function ProjectGallerySection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease }}
-            className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] mb-1"
+            className="font-mono text-xs uppercase font-bold tracking-[0.22em] text-[var(--primary-cta)] mb-2"
           >
             Visual Portfolio
           </motion.p>
@@ -180,7 +180,7 @@ export default function ProjectGallerySection() {
               onClick={() => setActiveTab(cat.id)}
               className={`px-4 py-2 rounded-full text-xs font-mono uppercase tracking-wider transition-all duration-300 ${
                 activeTab === cat.id
-                  ? "bg-[var(--primary-cta)] text-black shadow-lg scale-105 font-semibold"
+                  ? "bg-[var(--primary-cta)] text-white shadow-lg scale-105 font-semibold"
                   : "bg-card border border-border text-muted-foreground hover:text-foreground hover:border-[var(--primary-cta)]/50"
               }`}
             >
@@ -211,9 +211,9 @@ export default function ProjectGallerySection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, ease }}
-          className="text-center bg-card border border-border rounded-3xl p-8 max-w-2xl mx-auto backdrop-blur-sm"
+          className="text-center bg-card border border-border rounded-3xl p-8 max-w-2xl mx-auto backdrop-blur-sm shadow-sm"
         >
-          <p className="font-script text-[length:var(--text-script)] text-[var(--primary-cta)] mb-1">
+          <p className="font-mono text-xs uppercase font-bold tracking-[0.22em] text-[var(--primary-cta)] mb-2">
             Custom Home Preview
           </p>
           <h3 className="font-heading text-[length:var(--text-h3)] font-normal uppercase mb-3">Want to See How Your Home Would Look?</h3>
@@ -230,16 +230,16 @@ export default function ProjectGallerySection() {
       {/* Lightbox Modal */}
       {selectedImg && (
         <div
-          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-xl flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-stone-900/60 backdrop-blur-xl flex items-center justify-center p-4"
           onClick={() => setSelectedImg(null)}
         >
           <div
-            className="relative max-w-4xl w-full bg-[#101218] rounded-3xl border border-border p-5 shadow-2xl overflow-hidden"
+            className="relative max-w-4xl w-full bg-card rounded-3xl border border-border p-5 shadow-2xl overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             <button
               onClick={() => setSelectedImg(null)}
-              className="absolute top-4 right-4 size-9 rounded-full bg-black/70 text-foreground flex items-center justify-center hover:bg-black text-sm z-10 border border-white/10"
+              className="absolute top-4 right-4 size-9 rounded-full bg-stone-900/70 text-white flex items-center justify-center hover:bg-stone-900 text-sm z-10 border border-white/10"
             >
               ✕
             </button>

@@ -749,7 +749,7 @@ export default function LiquidGlassCarousel({
       >
         {items.map((item, i) => {
           const body = (
-            <div className="relative rounded-[var(--radius-card)] bg-black/40 border border-border p-4 w-[280px] sm:w-[320px]">
+            <div className="relative rounded-[var(--radius-card)] bg-card border border-border p-4 w-[280px] sm:w-[320px] shadow-sm">
               <img src={item.image} alt={item.alt ?? item.title} crossOrigin="anonymous" draggable={false} className="block h-[240px] w-full object-cover rounded-[var(--radius-image)] mb-3" />
               <div>
                 {item.subtitle && <p className="kit-label text-[var(--primary-cta)] mb-1">{item.subtitle}</p>}
@@ -790,7 +790,7 @@ export default function LiquidGlassCarousel({
           <div
             ref={captionRef}
             aria-live="polite"
-            className="pointer-events-none absolute top-6 sm:top-8 left-1/2 -translate-x-1/2 px-6 py-3.5 rounded-full bg-black/80 backdrop-blur-xl border border-white/10 text-center max-w-[90%] sm:max-w-xl shadow-2xl z-10"
+            className="pointer-events-none absolute top-6 sm:top-8 left-1/2 -translate-x-1/2 px-6 py-3.5 rounded-full bg-card/90 backdrop-blur-xl border border-border text-center max-w-[90%] sm:max-w-xl shadow-xl z-10"
           >
             {current.subtitle && (
               <span className="kit-label text-[var(--primary-cta)] flex items-center justify-center gap-1.5 mb-1">
@@ -804,7 +804,7 @@ export default function LiquidGlassCarousel({
           </div>
 
           {/* Interactive Hint */}
-          <div className="pointer-events-none absolute top-6 right-6 hidden sm:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-black/50 backdrop-blur-md border border-white/10 text-[11px] font-mono text-muted-foreground uppercase tracking-wider">
+          <div className="pointer-events-none absolute top-6 right-6 hidden sm:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/80 backdrop-blur-md border border-border text-[11px] font-mono text-muted-foreground uppercase tracking-wider shadow-sm">
             <span className="size-2 rounded-full bg-[var(--primary-cta)] animate-pulse" />
             <span>Drag or scroll to warp lens</span>
           </div>
@@ -815,7 +815,7 @@ export default function LiquidGlassCarousel({
               type="button"
               onClick={() => onItemClick(current)}
               aria-label="View photo details"
-              className="absolute bottom-6 left-6 z-10 hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-full bg-black/80 border border-white/15 text-xs font-mono uppercase tracking-wider text-foreground hover:bg-[var(--primary-cta)] hover:text-black transition-all shadow-xl"
+              className="absolute bottom-6 left-6 z-10 hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-full bg-card border border-border text-xs font-mono uppercase tracking-wider text-foreground hover:bg-[var(--primary-cta)] hover:text-white transition-all shadow-md"
             >
               <Maximize2 className="size-3.5" />
               <span>Inspect Photo</span>
@@ -823,7 +823,7 @@ export default function LiquidGlassCarousel({
           )}
 
           {/* Slider Control Bar */}
-          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-4 px-5 py-2.5 rounded-full bg-black/85 backdrop-blur-xl border border-white/10 shadow-2xl z-10">
+          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-4 px-5 py-2.5 rounded-full bg-card/90 backdrop-blur-xl border border-border shadow-xl z-10">
             <button
               type="button"
               aria-label="Previous slide"
