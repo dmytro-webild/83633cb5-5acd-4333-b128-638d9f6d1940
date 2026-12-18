@@ -253,7 +253,7 @@ export default function AtlantaHeroSection() {
           <div className="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-border/80 bg-slate-950 mb-5 group">
             {/* Real Residence Exterior Photo Background */}
             <img
-              src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+              src="https://img.b2bpic.net/free-photo/3d-modern-lighting-lamp-design_23-2151047590.jpg"
               alt="Luxury modern home exterior with permanent roofline lighting"
               className="h-full w-full object-cover brightness-[0.45] contrast-[1.1] transition-all duration-700"
             />
