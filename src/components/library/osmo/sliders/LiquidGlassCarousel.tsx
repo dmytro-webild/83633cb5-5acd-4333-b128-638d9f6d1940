@@ -31,7 +31,7 @@ interface LiquidGlassCarouselProps {
 }
 
 const defaultItems: LiquidGlassItem[] = [
-  { image: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797605297351-slznc0r2.jpg", title: "Marietta French Provincial Estate", subtitle: "Marietta, GA • Warm White Architectural" },
+  { image: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797605297351-slznc0r2.jpg", title: "Chick-fil-A", subtitle: "Marietta, GA • Warm White Architectural" },
   { image: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=80", title: "Alpharetta Craftsman Holiday Illumination", subtitle: "Alpharetta, GA • Christmas Colors" },
   { image: "https://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754962.jpg", title: "Buckhead Modern Estate Front Elevation", subtitle: "Buckhead, Atlanta • Front Elevation Detail" },
   { image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80", title: "Sandy Springs 4th of July Celebration", subtitle: "Sandy Springs, GA • Fourth of July Colors" },
