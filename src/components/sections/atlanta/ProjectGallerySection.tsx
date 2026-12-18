@@ -170,7 +170,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "christmas",
     categoryLabel: "Christmas Colors",
     location: "Canton, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/dark-style-christmas-celebration-scene-with-horror-setting_23-2151417348.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797613558643-jyj4e0s6.jpg",
     imageAlt: "Dark style christmas celebration scene with horror setting",
     accentColor: "#ef4444",
   },
