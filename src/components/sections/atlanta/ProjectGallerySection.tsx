@@ -130,7 +130,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "gameday",
     categoryLabel: "Game Day Lighting",
     location: "East Cobb, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754962.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797614618985-52b7cjo0.jpg",
     imageAlt: "house roofline decorated with bold red and black LED party lights at dusk",
     accentColor: "#dc2626",
   },
