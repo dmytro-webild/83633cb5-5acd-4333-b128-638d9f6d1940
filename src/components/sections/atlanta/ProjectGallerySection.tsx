@@ -60,7 +60,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "gameday",
     categoryLabel: "Game Day Lighting",
     location: "Milton, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754962.jpg?_wi=2",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797611555576-s07milpu.jpg",
     imageAlt: "Beautiful castle architecture",
     accentColor: "#dc2626",
   },
