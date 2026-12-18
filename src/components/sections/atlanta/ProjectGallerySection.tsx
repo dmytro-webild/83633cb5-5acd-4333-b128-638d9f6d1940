@@ -140,7 +140,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "rgb",
     categoryLabel: "Custom RGB Configurations",
     location: "Vinings, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-mature-woman-having-fun-time_23-2149232843.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797614587726-d5bvjpus.jpg",
     imageAlt: "Beautiful mature woman having a fun time",
     accentColor: "#a855f7",
   },
