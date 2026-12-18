@@ -190,7 +190,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "architectural",
     categoryLabel: "Front Elevation Detail",
     location: "Woodstock, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/luxurious-villa-with-modern-architectural-design_23-2151694094.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797613309530-k82bucfz.jpg",
     imageAlt: "Luxurious villa with modern architectural design",
     accentColor: "#d4af37",
   },
