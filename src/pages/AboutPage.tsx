@@ -1,5 +1,6 @@
 import LeadFormSection from "@/components/sections/atlanta/LeadFormSection";
 import { ShieldCheck, CheckCircle2, Phone } from "lucide-react";
+import { TransparentLogo } from "@/components/ui/TransparentLogo";
 
 const LOGO_URL = "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797421109383-xdelxqct.png";
 
@@ -39,7 +40,7 @@ export default function AboutPage() {
         <div className="mx-auto w-[var(--container)]">
           <div className="max-w-3xl flex flex-col gap-5">
             <div className="flex items-center gap-3">
-              <img src={LOGO_URL} alt="Atlanta Permanent Lights" className="h-10 w-auto object-contain" />
+              <TransparentLogo src={LOGO_URL} alt="Atlanta Permanent Lights" className="h-10 w-auto object-contain" />
               <span className="text-xs uppercase font-semibold text-[var(--primary-cta)] tracking-wider">Local Atlanta Specialists</span>
             </div>
             

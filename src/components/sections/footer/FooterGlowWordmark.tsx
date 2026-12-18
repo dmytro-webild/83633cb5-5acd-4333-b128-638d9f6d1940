@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from "motion/react";
 import { Phone, Mail, MapPin } from "lucide-react";
+import { TransparentLogo } from "@/components/ui/TransparentLogo";
 
 type FooterGlowWordmarkProps = {
   brand?: string;
@@ -59,7 +60,7 @@ export default function FooterGlowWordmark({
           {/* Left: Brand Logo & Contacts */}
           <div className="lg:col-span-5 flex flex-col gap-5">
             <a href="/" className="inline-block">
-              <img
+              <TransparentLogo
                 src={LOGO_URL}
                 alt="Atlanta Permanent Lights"
                 className="h-16 w-auto object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]"
