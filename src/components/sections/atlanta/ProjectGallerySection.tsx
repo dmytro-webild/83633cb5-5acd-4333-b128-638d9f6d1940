@@ -219,17 +219,15 @@ export default function ProjectGallerySection() {
   const carouselItems: LiquidGlassItem[] = filteredItems.map((item) => ({
     id: item.id,
     image: item.imageSrc,
-    title: item.title,
-    subtitle: [item.location, item.categoryLabel].filter(Boolean).join(" • "),
+    title: "",
+    subtitle: "",
     alt: item.imageAlt,
     category: item.category,
-    categoryLabel: item.categoryLabel,
-    location: item.location,
     accentColor: item.accentColor,
   }));
 
   const handleItemClick = (lgItem: LiquidGlassItem) => {
-    const original = GALLERY_ITEMS.find((g) => g.id === lgItem.id || g.title === lgItem.title);
+    const original = GALLERY_ITEMS.find((g) => g.id === lgItem.id);
     if (original) {
       setSelectedImg(original);
     }
@@ -348,17 +346,7 @@ export default function ProjectGallerySection() {
               alt={selectedImg.imageAlt}
               className="w-full h-auto max-h-[70vh] object-cover rounded-2xl mb-4"
             />
-            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 px-2">
-              <div>
-                {[selectedImg.location, selectedImg.categoryLabel].filter(Boolean).length > 0 && (
-                  <span className="kit-label text-[var(--primary-cta)]">
-                    {[selectedImg.location, selectedImg.categoryLabel].filter(Boolean).join(" • ")}
-                  </span>
-                )}
-                <h4 className="font-heading text-xl font-normal text-foreground">
-                  {selectedImg.title}
-                </h4>
-              </div>
+            <div className="flex justify-end px-2">
               <a href="/contact" className="btn-primary min-h-[2.75rem] text-xs">
                 <span className="btn-label">Get Estimate for Similar House</span>
               </a>
