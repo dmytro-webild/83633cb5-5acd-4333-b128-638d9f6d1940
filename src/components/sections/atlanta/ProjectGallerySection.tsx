@@ -180,7 +180,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "rgb",
     categoryLabel: "Custom RGB Configurations",
     location: "Sandy Springs, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-dreamy-aesthetic-landscape_23-2151445732.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797613483036-rzfcmn2g.png",
     imageAlt: "Beautiful dreamy aesthetic landscape",
     accentColor: "#a855f7",
   },
