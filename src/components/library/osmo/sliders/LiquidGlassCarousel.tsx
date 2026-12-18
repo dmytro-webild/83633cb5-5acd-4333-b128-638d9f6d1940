@@ -750,11 +750,13 @@ export default function LiquidGlassCarousel({
         {items.map((item, i) => {
           const body = (
             <div className="relative rounded-[var(--radius-card)] bg-card border border-border p-4 w-[280px] sm:w-[320px] shadow-sm">
-              <img src={item.image} alt={item.alt ?? item.title} crossOrigin="anonymous" draggable={false} className="block h-[240px] w-full object-cover rounded-[var(--radius-image)] mb-3" />
-              <div>
-                {item.subtitle && <p className="kit-label text-[var(--primary-cta)] mb-1">{item.subtitle}</p>}
-                <h3 className="font-heading text-base text-foreground leading-snug">{item.title}</h3>
-              </div>
+              <img src={item.image} alt={item.alt ?? item.title ?? "Gallery photo"} crossOrigin="anonymous" draggable={false} className="block h-[240px] w-full object-cover rounded-[var(--radius-image)]" />
+              {(item.subtitle || item.title) && (
+                <div className="mt-3">
+                  {item.subtitle && <p className="kit-label text-[var(--primary-cta)] mb-1">{item.subtitle}</p>}
+                  {item.title && <h3 className="font-heading text-base text-foreground leading-snug">{item.title}</h3>}
+                </div>
+              )}
             </div>
           );
           return item.href ? (
@@ -787,21 +789,25 @@ export default function LiquidGlassCarousel({
       {canvasOn && current && (
         <>
           {/* Active Item Floating Glass Header Badge */}
-          <div
-            ref={captionRef}
-            aria-live="polite"
-            className="pointer-events-none absolute top-6 sm:top-8 left-1/2 -translate-x-1/2 px-6 py-3.5 rounded-full bg-card/90 backdrop-blur-xl border border-border text-center max-w-[90%] sm:max-w-xl shadow-xl z-10"
-          >
-            {current.subtitle && (
-              <span className="kit-label text-[var(--primary-cta)] flex items-center justify-center gap-1.5 mb-1">
-                <Tag className="size-3 text-[var(--primary-cta)]" />
-                {current.subtitle}
-              </span>
-            )}
-            <h3 className="font-heading text-base sm:text-xl text-foreground font-normal tracking-tight uppercase leading-tight truncate">
-              {current.title}
-            </h3>
-          </div>
+          {(current.subtitle || current.title) && (
+            <div
+              ref={captionRef}
+              aria-live="polite"
+              className="pointer-events-none absolute top-6 sm:top-8 left-1/2 -translate-x-1/2 px-6 py-3.5 rounded-full bg-card/90 backdrop-blur-xl border border-border text-center max-w-[90%] sm:max-w-xl shadow-xl z-10"
+            >
+              {current.subtitle && (
+                <span className="kit-label text-[var(--primary-cta)] flex items-center justify-center gap-1.5 mb-1">
+                  <Tag className="size-3 text-[var(--primary-cta)]" />
+                  {current.subtitle}
+                </span>
+              )}
+              {current.title && (
+                <h3 className="font-heading text-base sm:text-xl text-foreground font-normal tracking-tight uppercase leading-tight truncate">
+                  {current.title}
+                </h3>
+              )}
+            </div>
+          )}
 
           {/* Interactive Hint */}
           <div className="pointer-events-none absolute top-6 right-6 hidden sm:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card/80 backdrop-blur-md border border-border text-[11px] font-mono text-muted-foreground uppercase tracking-wider shadow-sm">
