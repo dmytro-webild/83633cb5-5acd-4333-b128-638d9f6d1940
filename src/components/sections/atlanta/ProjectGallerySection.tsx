@@ -70,7 +70,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "rgb",
     categoryLabel: "Custom RGB Configurations",
     location: "Johns Creek, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-luxury-chair-with-umbrella-deck-pool-resort_74190-3960.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797611512251-q01nw7a9.jpg",
     imageAlt: "Beautiful luxury chair with umbrella deck and pool resort",
     accentColor: "#a855f7",
   },
