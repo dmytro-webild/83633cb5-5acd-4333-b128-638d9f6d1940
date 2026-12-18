@@ -90,7 +90,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "architectural",
     categoryLabel: "Front Elevation Detail",
     location: "Dunwoody, GA",
-    imageSrc: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797611379874-ht2auzww.webp",
     imageAlt: "Subtle architectural roofline track lighting on luxury home",
     accentColor: "#d4af37",
   },
