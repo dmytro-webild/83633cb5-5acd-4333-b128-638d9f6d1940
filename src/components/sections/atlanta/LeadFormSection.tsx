@@ -1,11 +1,34 @@
+import { useEffect } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { useSiteForm } from "@/components/kit/submitForm";
-import { Phone, Mail, MapPin, CheckCircle, Clock, ShieldCheck } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, ShieldCheck } from "lucide-react";
 
 export default function LeadFormSection() {
   const reduce = useReducedMotion();
   const ease = [0.19, 1, 0.22, 1] as const;
-  const form = useSiteForm();
+
+  useEffect(() => {
+    const scriptId = "jobber-work-request-script";
+    const existingScript = document.getElementById(scriptId);
+    if (existingScript) {
+      existingScript.remove();
+    }
+
+    const script = document.createElement("script");
+    script.id = scriptId;
+    script.src = "https://d3ey4dbjkt2f6s.cloudfront.net/assets/static_link/work_request_embed_snippet.js";
+    script.setAttribute("clienthub_id", "27a23891-31f0-4b91-b63c-a7424db6d937-5458190");
+    script.setAttribute("form_url", "https://clienthub.getjobber.com/client_hubs/27a23891-31f0-4b91-b63c-a7424db6d937/public/work_request/embedded_work_request_form?form_id=5458190");
+    script.async = true;
+
+    document.body.appendChild(script);
+
+    return () => {
+      const s = document.getElementById(scriptId);
+      if (s) {
+        s.remove();
+      }
+    };
+  }, []);
 
   return (
     <section id="contact" className="relative py-[var(--section-space)] text-foreground overflow-hidden">
@@ -123,7 +146,7 @@ export default function LeadFormSection() {
             </div>
           </motion.div>
 
-          {/* Right Column: Interactive Quote Form */}
+          {/* Right Column: Embedded Jobber Form */}
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -137,118 +160,15 @@ export default function LeadFormSection() {
                 Fill out the quick form below and our local lighting technician will follow up with exact pricing.
               </p>
 
-              {form.sent ? (
-                <div className="py-12 px-6 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 text-center flex flex-col items-center gap-4">
-                  <div className="size-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
-                    <CheckCircle className="size-8" />
-                  </div>
-                  <h4 className="font-heading text-2xl font-normal text-foreground">Estimate Request Received!</h4>
-                  <p className="text-xs text-muted-foreground max-w-md font-light leading-relaxed">
-                    Thank you. Our Atlanta Permanent Lights team has received your request and will contact you within 24 hours. For immediate service, call us at (404) 445-8837.
-                  </p>
-                </div>
-              ) : (
-                <form onSubmit={form.onSubmit} className="flex flex-col gap-4">
-                  {form.honeypot}
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-[11px] font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
-                        Full Name *
-                      </label>
-                      <input
-                        type="text"
-                        name="name"
-                        required
-                        placeholder="e.g. Robert Vance"
-                        className="w-full rounded-xl border border-border bg-background/80 px-4 py-3 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-[var(--primary-cta)] focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label className="block text-[11px] font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
-                        Phone Number *
-                      </label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        required
-                        placeholder=""
-                        className="w-full rounded-xl border border-border bg-background/80 px-4 py-3 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-[var(--primary-cta)] focus:outline-none"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-[11px] font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
-                        Email Address *
-                      </label>
-                      <input
-                        type="email"
-                        name="email"
-                        required
-                        placeholder="name@example.com"
-                        className="w-full rounded-xl border border-border bg-background/80 px-4 py-3 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-[var(--primary-cta)] focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label className="block text-[11px] font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
-                        City / Community *
-                      </label>
-                      <input
-                        type="text"
-                        name="city"
-                        required
-                        placeholder="e.g. Marietta, Alpharetta, Buckhead"
-                        className="w-full rounded-xl border border-border bg-background/80 px-4 py-3 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-[var(--primary-cta)] focus:outline-none"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
-                      Lighting Preferences
-                    </label>
-                    <select
-                      name="interest"
-                      className="w-full rounded-xl border border-border bg-background/80 px-4 py-3 text-xs text-foreground focus:border-[var(--primary-cta)] focus:outline-none"
-                    >
-                      <option value="Warm White Everyday Architectural">Warm White Everyday Architectural</option>
-                      <option value="Full RGBW Holiday & Seasonal Package">Full RGBW Holiday & Seasonal Package</option>
-                      <option value="Game Day & Accent Lighting">Game Day & Accent Lighting</option>
-                      <option value="Whole House Roofline & Patio Package">Whole House Roofline & Patio Package</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
-                      Property Address / Project Details
-                    </label>
-                    <textarea
-                      name="message"
-                      rows={3}
-                      placeholder="Tell us about your home (number of stories, approximate roofline feet, or preferred timeline)..."
-                      className="w-full rounded-xl border border-border bg-background/80 px-4 py-3 text-xs text-foreground placeholder:text-muted-foreground/60 focus:border-[var(--primary-cta)] focus:outline-none"
-                    />
-                  </div>
-
-                  {form.failed && (
-                    <div className="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-400 text-xs font-sans">
-                      {form.error || "Unable to send request. Please check your connection or call (404) 445-8837."}
-                    </div>
-                  )}
-
-                  <button
-                    type="submit"
-                    disabled={form.sending}
-                    className="btn-primary w-full justify-between mt-2"
-                  >
-                    <span className="btn-label">{form.sending ? "Submitting Estimate Request..." : "Submit Estimate Request"}</span>
-                  </button>
-                </form>
-              )}
+              <link
+                rel="stylesheet"
+                href="https://d3ey4dbjkt2f6s.cloudfront.net/assets/external/work_request_embed.css"
+                media="screen"
+              />
+              <div
+                id="27a23891-31f0-4b91-b63c-a7424db6d937-5458190"
+                className="w-full min-h-[450px]"
+              />
             </div>
           </motion.div>
 
