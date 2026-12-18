@@ -30,7 +30,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "christmas",
     categoryLabel: "Christmas Colors",
     location: "Alpharetta, GA",
-    imageSrc: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=80",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797611661127-wdgylx1v.jpg",
     imageAlt: "Christmas red and green roofline lighting on residence",
     accentColor: "#ef4444",
   },
