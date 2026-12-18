@@ -160,7 +160,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "warm-white",
     categoryLabel: "Warm White Architectural",
     location: "Kennesaw, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-scene-from-community-showing-care-support-from-people_23-2151261185.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797614419442-6iy1m8wc.jpg",
     imageAlt: "Lifestyle scene from community showing care and support from people",
     accentColor: "#fef08a",
   },
