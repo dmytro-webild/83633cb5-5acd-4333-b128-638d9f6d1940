@@ -169,7 +169,7 @@ export default function LightingSystemSection() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative rounded-2xl border border-border overflow-hidden shadow-2xl w-full">
                 <img
-                  src="https://img.b2bpic.net/free-photo/detail-shot-modern-business-buildings_1359-970.jpg"
+                  src="https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797604260610-pezol3i3.jpg"
                   alt="detail shot of modern business buildings"
                   className="h-64 w-full object-cover"
                 />
