@@ -120,7 +120,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "architectural",
     categoryLabel: "Front Elevation Detail",
     location: "Suwanee, GA",
-    imageSrc: "https://img.b2bpic.net/free-photo/couple-embracing-each-other-while-outdoors-night_23-2149215093.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797614652736-xcyp888y.jpg",
     imageAlt: "Couple embracing each other while outdoors at night",
     accentColor: "#d4af37",
   },
