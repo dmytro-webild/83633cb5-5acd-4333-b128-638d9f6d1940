@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@200;300;400;500&family=Playfair+Display+SC:wght@400;700&family=Qwitcher+Grypen:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@200;300;400;500&family=Playfair+Display+SC:wght@400;700&family=Qwitcher+Grypen:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Syne:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,22 +9,22 @@
 
 /* webild:theme-ai */
 :root {
-  --glow-deep: #5c130a;
-  --glow-mid: #e05134;
-  --glow-low: #ffb3a3;
-  --glow-floor: #ffeae6;
-  --glass-tint: #b82f16;
-  --glass-glow: #ffa28f;
-  --glass-sky: #2a0704;
-  --primary-cta: #f8f6ee;
-  --primary-cta-text: #070201;
-  --secondary-cta: #110402;
-  --secondary-cta-text: #f8f6ee;
+  --glow-deep: #2e3a04;
+  --glow-mid: #8ab010;
+  --glow-low: #dcf47a;
+  --glow-floor: #f8ffd8;
+  --glass-tint: #6e9608;
+  --glass-glow: #d4f25a;
+  --glass-sky: #161c02;
+  --primary-cta: #f6f6ec;
+  --primary-cta-text: #040501;
+  --secondary-cta: #0a0d01;
+  --secondary-cta-text: #f6f6ec;
   --background-accent: #f2542d;
 
-  --background: #070201;
-  --foreground: #f8f6ee;
-  --card: #180603;
+  --background: #040501;
+  --foreground: #f6f6ec;
+  --card: #0f1302;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -32,15 +32,15 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #150502;
-  --muted-foreground: #9c9a95;
-  --accent: #ffa28f;
-  --accent-foreground: #070201;
-  --deep: #040201;
-  --deep-foreground: #f8f6ee;
+  --muted: #0c1001;
+  --muted-foreground: #9a9a90;
+  --accent: #d4f25a;
+  --accent-foreground: #040501;
+  --deep: #020301;
+  --deep-foreground: #f6f6ec;
   --destructive: #ff6b5b;
   --destructive-foreground: #ffffff;
-  --border: #2b2725;
+  --border: #282a23;
   --input: var(--border);
   --ring: var(--primary-cta);
   --hairline: color-mix(in srgb, var(--foreground) 14%, transparent);
@@ -58,8 +58,8 @@
     radial-gradient(ellipse 70% 60% at 50% 45%, rgb(242 84 45 / 0.12) 0%, transparent 70%),
     radial-gradient(ellipse 120% 110% at 50% 50%, transparent 55%, rgb(0 0 0 / 0.9) 100%);
 
-  --font-heading: "Space Grotesk", "Didot", "Bodoni 72", Georgia, serif;
-  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Syne", "Didot", "Bodoni 72", Georgia, serif;
+  --font-body: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-accent: "Qwitcher Grypen", "Snell Roundhand", cursive;
   --font-serif: var(--font-heading);
