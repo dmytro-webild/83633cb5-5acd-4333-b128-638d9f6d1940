@@ -110,7 +110,7 @@ const GALLERY_ITEMS: GalleryItem[] = [
     category: "christmas",
     categoryLabel: "Christmas Colors",
     location: "Cumming, GA",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797614715271-nb3309rw.jpg",
     imageAlt: "festive red and green christmas roofline lights on modern estate house at night",
     accentColor: "#ef4444",
   },
