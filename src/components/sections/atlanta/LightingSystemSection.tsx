@@ -130,11 +130,6 @@ export default function LightingSystemSection() {
                     {feat.description}
                   </p>
                 </div>
-
-                <div className="mt-6 pt-3 border-t border-border/50 flex items-center justify-between text-[11px] font-sans font-medium text-[var(--primary-cta)]">
-                  <span>Learn System Detail</span>
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
-                </div>
               </motion.div>
             );
           })}
