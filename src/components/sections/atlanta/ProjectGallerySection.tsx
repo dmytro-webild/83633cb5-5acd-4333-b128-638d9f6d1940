@@ -18,8 +18,8 @@ const GALLERY_ITEMS: GalleryItem[] = [
     id: "g1",
     title: "Chick-fil-a",
     category: "warm-white",
-    categoryLabel: "Warm White Architectural",
-    location: "Marietta, GA",
+    categoryLabel: "",
+    location: "",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NWnXfgQA7QasvNktzxoIdypFry/uploaded-1797605297351-slznc0r2.jpg",
     imageAlt: "View from the ceiling of decorated celebration hall with round tables",
     accentColor: "#fef08a",
@@ -120,7 +120,7 @@ export default function ProjectGallerySection() {
     id: item.id,
     image: item.imageSrc,
     title: item.title,
-    subtitle: `${item.location} • ${item.categoryLabel}`,
+    subtitle: [item.location, item.categoryLabel].filter(Boolean).join(" • "),
     alt: item.imageAlt,
     category: item.category,
     categoryLabel: item.categoryLabel,
@@ -250,9 +250,11 @@ export default function ProjectGallerySection() {
             />
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 px-2">
               <div>
-                <span className="kit-label text-[var(--primary-cta)]">
-                  {selectedImg.location} • {selectedImg.categoryLabel}
-                </span>
+                {[selectedImg.location, selectedImg.categoryLabel].filter(Boolean).length > 0 && (
+                  <span className="kit-label text-[var(--primary-cta)]">
+                    {[selectedImg.location, selectedImg.categoryLabel].filter(Boolean).join(" • ")}
+                  </span>
+                )}
                 <h4 className="font-heading text-xl font-normal text-foreground">
                   {selectedImg.title}
                 </h4>
