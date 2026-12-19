@@ -138,9 +138,9 @@ export default function AtlantaHeroSection() {
       {/* Background Soft Studio Glow & Dusk Luxury Residence */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="https://img.b2bpic.net/free-photo/wall-elegant-electricity-decor-background_1203-5160.jpg"
-          alt="wall elegant electricity decor background"
-          className="h-full w-full object-cover object-center opacity-25"
+          src="https://img.b2bpic.net/free-photo/minimalist-architecture-space_23-2151912512.jpg"
+          alt="Minimalist architecture space"
+          className="h-full w-full object-cover object-center opacity-40"
         />
         <div
           className="absolute inset-0 transition-all duration-700 pointer-events-none mix-blend-screen opacity-50"
