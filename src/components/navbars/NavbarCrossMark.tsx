@@ -69,7 +69,7 @@ export default function NavbarCrossMark({
             <TransparentLogo
               src={LOGO_URL}
               alt="Atlanta Permanent Lights"
-              className="h-13 sm:h-15 w-auto max-w-[250px] object-contain drop-shadow-[0_2px_12px_rgba(217,119,6,0.2)]"
+              className="h-13 sm:h-15 w-auto max-w-[250px] object-contain drop-shadow-[0_2px_12px_rgba(35,139,149,0.25)]"
             />
           </a>
 
