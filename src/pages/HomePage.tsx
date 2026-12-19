@@ -13,16 +13,16 @@ export default function HomePage() {
         <AtlantaHeroSection />
       </div>
 
+      <div id="gallery-preview" data-webild-section="ProjectGallerySection" data-section="gallery">
+        <ProjectGallerySection />
+      </div>
+
       <div id="system-preview" data-webild-section="LightingSystemSection" data-section="system">
         <LightingSystemSection />
       </div>
 
       <div id="why-us" data-webild-section="WhyChooseUsSection" data-section="why-us">
         <WhyChooseUsSection />
-      </div>
-
-      <div id="gallery-preview" data-webild-section="ProjectGallerySection" data-section="gallery">
-        <ProjectGallerySection />
       </div>
 
       <div id="testimonials" data-webild-section="TestimonialGlassQuotes" data-section="testimonials">
