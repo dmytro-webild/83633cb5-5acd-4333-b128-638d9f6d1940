@@ -16,14 +16,6 @@ type LightTheme = {
 
 const LIGHT_THEMES: LightTheme[] = [
   {
-    id: "logo-signature",
-    name: "Atlanta Signature Teal & Coral",
-    glowClass: "shadow-[0_0_50px_rgba(35,139,149,0.6)]",
-    badge: "Logo Signature",
-    accentHex: "#238b95",
-    colors: ["#238b95", "#d94a38", "#f5b638"],
-  },
-  {
     id: "warm-white",
     name: "Architectural Warm White (2700K)",
     glowClass: "shadow-[0_0_50px_rgba(254,240,138,0.5)]",
@@ -48,12 +40,20 @@ const LIGHT_THEMES: LightTheme[] = [
     colors: ["#ef4444", "#ffffff", "#3b82f6"],
   },
   {
+    id: "gameday",
+    name: "Atlanta Game Day (Falcons/Bulldogs)",
+    glowClass: "shadow-[0_0_50px_rgba(220,38,38,0.5)]",
+    badge: "Game Day Spirit",
+    accentHex: "#dc2626",
+    colors: ["#dc2626", "#ffffff", "#18181b"],
+  },
+  {
     id: "sunset",
-    name: "Golden Sunset & Sunset Coral",
-    glowClass: "shadow-[0_0_50px_rgba(217,74,56,0.5)]",
-    badge: "Warm Sunset",
-    accentHex: "#d94a38",
-    colors: ["#d94a38", "#f5b638"],
+    name: "Golden Sunset & Amber Glow",
+    glowClass: "shadow-[0_0_50px_rgba(245,158,11,0.5)]",
+    badge: "Warm Architectural",
+    accentHex: "#f59e0b",
+    colors: ["#f59e0b", "#fbbf24"],
   },
   {
     id: "cyber",
@@ -61,18 +61,18 @@ const LIGHT_THEMES: LightTheme[] = [
     glowClass: "shadow-[0_0_50px_rgba(168,85,247,0.5)]",
     badge: "Modern Party",
     accentHex: "#a855f7",
-    colors: ["#a855f7", "#238b95"],
+    colors: ["#a855f7", "#06b6d4"],
   },
 ];
 
 const COLOR_SWATCHES = [
-  { name: "Logo Teal", hex: "#238b95" },
-  { name: "Sunset Crimson", hex: "#d94a38" },
-  { name: "Warm Gold", hex: "#f5b638" },
+  { name: "Warm Gold", hex: "#fef08a" },
   { name: "Ruby Red", hex: "#ef4444" },
   { name: "Emerald Green", hex: "#10b981" },
   { name: "Electric Blue", hex: "#3b82f6" },
+  { name: "Amber Orange", hex: "#f59e0b" },
   { name: "Royal Purple", hex: "#8b5cf6" },
+  { name: "Cyan Teal", hex: "#06b6d4" },
   { name: "Crisp White", hex: "#ffffff" },
 ];
 
@@ -161,25 +161,24 @@ export default function AtlantaHeroSection() {
 
       <div className="relative z-10 mx-auto w-[var(--container)]">
         
-        {/* Top Prominent Logo Showcase */}
+        {/* Top Logo Badge */}
         <motion.div
-          initial={reduce ? false : { opacity: 0, y: 15, scale: 0.95 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
+          initial={reduce ? false : { opacity: 0, y: 15 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease }}
-          className="flex flex-col items-center justify-center mb-8 text-center"
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mb-8 text-center"
         >
-          <div className="relative group p-4 sm:p-6 md:p-8 rounded-3xl bg-card/30 backdrop-blur-sm border border-[var(--primary-cta)]/20 shadow-2xl mb-4">
-            <div className="absolute inset-0 rounded-3xl bg-gradient-to-b from-[var(--primary-cta)]/10 via-transparent to-[var(--secondary-cta)]/5 pointer-events-none" />
-            <TransparentLogo
-              src={LOGO_URL}
-              alt="Atlanta Permanent Lights"
-              className="h-36 sm:h-48 md:h-60 lg:h-72 w-auto max-w-[90vw] object-contain drop-shadow-[0_12px_40px_rgba(35,139,149,0.35)] transition-transform duration-500 group-hover:scale-[1.02]"
-            />
-          </div>
-          <div className="flex flex-col items-center">
-            <span className="text-xs sm:text-sm uppercase font-bold tracking-[0.25em] text-[var(--primary-cta)] font-mono">
+          <TransparentLogo
+            src={LOGO_URL}
+            alt="Atlanta Permanent Lights"
+            className="h-20 sm:h-24 md:h-28 w-auto object-contain drop-shadow-[0_4px_24px_rgba(217,119,6,0.25)]"
+          />
+          <span className="hidden sm:inline-block h-10 sm:h-12 w-px bg-border/80" />
+          <div className="flex flex-col text-center sm:text-left">
+            <span className="text-sm sm:text-base md:text-lg uppercase font-bold tracking-[0.22em] text-[var(--foreground)] font-mono">
               Atlanta Permanent Lights
             </span>
+            <span className="text-xs text-muted-foreground font-mono uppercase tracking-wider"></span>
           </div>
         </motion.div>
 
