@@ -138,8 +138,8 @@ export default function AtlantaHeroSection() {
       {/* Background Soft Studio Glow & Dusk Luxury Residence */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="photo://modern luxury home at dusk with warm white permanent LED soffit roofline lighting"
-          alt="Beautiful modern luxury home at dusk showcasing professional warm white permanent LED soffit roofline lighting"
+          src="https://img.b2bpic.net/free-photo/minimalist-architecture-space_23-2151912512.jpg"
+          alt="Minimalist architecture space"
           className="h-full w-full object-cover object-center opacity-40"
         />
         <div
