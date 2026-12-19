@@ -9,22 +9,22 @@
 
 /* webild:theme-ai */
 :root {
-  --glow-deep: #fff8e8;
-  --glow-mid: #238b95;
-  --glow-low: #d94a38;
+  --glow-deep: #fef3c7;
+  --glow-mid: #f59e0b;
+  --glow-low: #d97706;
   --glow-floor: #ffffff;
-  --glass-tint: #238b95;
-  --glass-glow: #d94a38;
-  --glass-sky: #f2f9f9;
+  --glass-tint: #f59e0b;
+  --glass-glow: #d97706;
+  --glass-sky: #fffbeb;
 
-  --primary-cta: #238b95;
+  --primary-cta: #d97706;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #d94a38;
-  --secondary-cta-text: #ffffff;
-  --background-accent: #d94a38;
+  --secondary-cta: #292524;
+  --secondary-cta-text: #faf7f2;
+  --background-accent: #ea580c;
 
   --background: #faf7f2;
-  --foreground: #181e20;
+  --foreground: #1c1917;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -33,30 +33,30 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #edf5f6;
-  --muted-foreground: #50666a;
-  --accent: #238b95;
+  --muted: #f4efe6;
+  --muted-foreground: #6e675e;
+  --accent: #d97706;
   --accent-foreground: #ffffff;
-  --deep: #edf5f6;
+  --deep: #f4efe6;
   --deep-foreground: var(--foreground);
   --destructive: #dc2626;
   --destructive-foreground: #ffffff;
-  --border: #d4e3e5;
+  --border: #e6dfd5;
   --input: var(--border);
   --ring: var(--primary-cta);
   --hairline: color-mix(in srgb, var(--foreground) 10%, transparent);
-  --tint-1: #238b95;
-  --tint-2: #d94a38;
-  --tint-3: #f5b638;
+  --tint-1: #d97706;
+  --tint-2: #ea580c;
+  --tint-3: #f59e0b;
 
-  --backdrop-shade: 35 139 149;
-  --backdrop-glow: 217 74 56;
+  --backdrop-shade: 217 119 6;
+  --backdrop-glow: 245 158 11;
   --backdrop-light:
-    radial-gradient(ellipse 70% 60% at 50% 45%, rgb(35 139 149 / 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 60% at 50% 45%, rgb(217 119 6 / 0.07) 0%, transparent 70%),
     radial-gradient(ellipse 120% 110% at 50% 50%, transparent 55%, rgb(250 247 242 / 0.95) 100%);
-  --backdrop-deep-shade: 35 139 149;
+  --backdrop-deep-shade: 217 119 6;
   --backdrop-deep:
-    radial-gradient(ellipse 70% 60% at 50% 45%, rgb(35 139 149 / 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 60% at 50% 45%, rgb(217 119 6 / 0.07) 0%, transparent 70%),
     radial-gradient(ellipse 120% 110% at 50% 50%, transparent 55%, rgb(250 247 242 / 0.95) 100%);
 
   --font-heading: "Unbounded", "Didot", "Bodoni 72", Georgia, serif;
@@ -245,14 +245,14 @@
   .btn-primary {
     background: var(--primary-cta);
     color: var(--primary-cta-text);
-    box-shadow: 0 4px 20px rgba(35, 139, 149, 0.35);
+    box-shadow: 0 4px 20px rgba(217, 119, 6, 0.35);
   }
 
   .btn-primary:hover,
   .btn-primary:focus-visible {
-    background: #186770;
+    background: #b45309;
     color: #ffffff;
-    box-shadow: 0 6px 28px rgba(35, 139, 149, 0.55);
+    box-shadow: 0 6px 28px rgba(217, 119, 6, 0.55);
   }
 
   .btn-secondary {
